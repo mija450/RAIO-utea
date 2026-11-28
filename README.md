@@ -1,8 +1,10 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Banner RAIO - UTEA Filial Cusco" width="100%">
+  <img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/banner.png" alt="Banner RAIO - UTEA Filial Cusco" width="100%">
 </div>
 
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/logo.png" alt="Logo de RAIO" width="110">
 
 # RAIO — Research on Academic Interaction and Outcomes
 
@@ -43,7 +45,7 @@
 
 </div>
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/divider.svg" alt="" width="100%"></p>
 
 ## 🎯 ¿Qué es RAIO?
 
@@ -54,7 +56,7 @@ Convierte los hábitos digitales en un **perfil de uso visual, inmediato y seudo
 > [!NOTE]
 > RAIO describe frecuencias de uso declaradas por el propio estudiante. **No es un diagnóstico clínico** ni evalúa al estudiante.
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/divider.svg" alt="" width="100%"></p>
 
 ## ✨ Funcionalidades
 
@@ -73,23 +75,23 @@ Convierte los hábitos digitales en un **perfil de uso visual, inmediato y seudo
 | 🖥️ **Panel web** | Seguimiento de la participación y exportación de la base de datos a CSV para SPSS. |
 | 🎨 **Temas** | Modos Claro, Gris y Oscuro. |
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/divider.svg" alt="" width="100%"></p>
 
 ## 📱 Vista de la aplicación
 
 <p align="center">
-  <img src="assets/celular_1.png" alt="Pantalla de inicio de RAIO" width="230">
+  <img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/celular_1.png" alt="Pantalla de inicio de RAIO" width="230">
   &nbsp;&nbsp;
-  <img src="assets/celular_2.png" alt="Acceso con código y PIN" width="230">
+  <img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/celular_2.png" alt="Acceso con código y PIN" width="230">
   &nbsp;&nbsp;
-  <img src="assets/celular_3.png" alt="Perfil de uso" width="230">
+  <img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/celular_3.png" alt="Perfil de uso" width="230">
 </p>
 
 <p align="center">
   <sub><b>1.</b> Inicio &nbsp;·&nbsp; <b>2.</b> Acceso con código y PIN &nbsp;·&nbsp; <b>3.</b> Perfil de uso y recomendaciones</sub>
 </p>
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/divider.svg" alt="" width="100%"></p>
 
 ## 📐 Qué mide RAIO
 
@@ -111,7 +113,7 @@ Cada dimensión se interpreta por separado. **RAIO no calcula un puntaje global.
 | **PPS** — Promedio Ponderado Semestral | PPS = Σ(nota × créditos) / Σ créditos | 0.00 – 20.00 |
 | **TAA** — Tasa de Asignaturas Aprobadas | TAA = aprobadas / matriculadas × 100 (aprobada: nota ≥ 11) | 0 % – 100 % |
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/divider.svg" alt="" width="100%"></p>
 
 ## 📊 Perfil de uso
 
@@ -130,7 +132,7 @@ Un **IBU positivo** indica que predomina el uso académico del celular; un **IBU
 > [!IMPORTANT]
 > Las etiquetas de frecuencia usan tercios del rango de la escala y **no son puntos de corte validados**. Sirven para orientar al estudiante, no para clasificarlo.
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/divider.svg" alt="" width="100%"></p>
 
 ## 🏗️ Arquitectura
 
@@ -163,7 +165,7 @@ flowchart LR
 
 La calidad del software se verifica con criterios de la norma **ISO/IEC 25010** (adecuación funcional, usabilidad, seguridad, fiabilidad y eficiencia), y la usabilidad se mide con la **escala SUS** en el piloto (meta ≥ 68 puntos).
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/divider.svg" alt="" width="100%"></p>
 
 ## 🔬 Contexto de investigación
 
@@ -176,12 +178,12 @@ La calidad del software se verifica con criterios de la norma **ISO/IEC 25010** 
 | Análisis | Rho de Spearman para los 8 pares dimensión-indicador, con corrección de Holm y Spearman parcial |
 | Instrumento | Validación de contenido por juicio de expertos (V de Aiken) y confiabilidad con alfa de Cronbach en el piloto |
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/divider.svg" alt="" width="100%"></p>
 
 ## 📥 Descarga e instalación
 
 <div align="center">
-  <img src="assets/qr.png" alt="Código QR de descarga de RAIO" width="160"><br>
+  <img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/qr.png" alt="Código QR de descarga de RAIO" width="160"><br>
   <sub><b>Escanea el código QR o descarga el APK desde Releases</b></sub>
 </div>
 
@@ -195,7 +197,7 @@ La calidad del software se verifica con criterios de la norma **ISO/IEC 25010** 
 > [!TIP]
 > ¿Tienes iPhone o no puedes instalar la app? Usa la **versión web** de RAIO con el mismo código y PIN.
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/divider.svg" alt="" width="100%"></p>
 
 ## 🔒 Privacidad y ética
 
@@ -206,7 +208,7 @@ La calidad del software se verifica con criterios de la norma **ISO/IEC 25010** 
 - **Protección de datos:** el tratamiento cumple la Ley N.° 29733 de Protección de Datos Personales y su Reglamento.
 - **Uso exclusivo académico:** los datos solo se usan con fines de investigación y se presentan de forma agregada.
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/divider.svg" alt="" width="100%"></p>
 
 ## 📚 Citación (APA 7)
 
@@ -214,8 +216,36 @@ La calidad del software se verifica con criterios de la norma **ISO/IEC 25010** 
 Castro Muñoz, V. M. (2026). RAIO: Research on Academic Interaction and Outcomes (Versión 1.0.0) [Aplicación móvil]. GitHub. https://github.com/mija450/RAIO-utea
 ```
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/divider.svg" alt="" width="100%"></p>
 
-<div align="center">
-  <sub>Desarrollado por <b>Vil Mijael Castro Muñoz</b> · Escuela Profesional de Ingeniería de Sistemas e Informática · Universidad Tecnológica de los Andes, Filial Cusco · 2026</sub>
-</div>
+## 📄 Licencia
+
+Este proyecto se distribuye bajo los términos indicados en el archivo [`LICENSE`](LICENSE). Su uso está orientado a fines académicos y de investigación. Para cualquier otro uso, consulta primero al autor.
+
+<p align="center"><img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/divider.svg" alt="" width="100%"></p>
+
+## 👤 Autor
+
+<table align="center">
+  <tr>
+    <td align="center" width="160">
+      <img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/utea.png" alt="Escudo de la Universidad Tecnológica de los Andes" width="95">
+    </td>
+    <td>
+      <b>Br. Vil Mijael Castro Muñoz</b><br>
+      Escuela Profesional de Ingeniería de Sistemas e Informática<br>
+      Universidad Tecnológica de los Andes, Filial Cusco<br>
+      GitHub: <a href="https://github.com/mija450">@mija450</a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mija450/RAIO-utea/main/assets/banner_2.png" alt="RAIO desarrollado con Flutter" width="100%">
+</p>
+
+<p align="center">
+  <sub>RAIO · Research on Academic Interaction and Outcomes · UTEA Filial Cusco · 2026</sub>
+</p>
