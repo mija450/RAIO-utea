@@ -14,13 +14,15 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
-body{font-family:"Manrope","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:#eef2f8;color:var(--ink);-webkit-font-smoothing:antialiased}
+:root{--fondo-blob:rgba(29,108,242,0.05);--fondo-linea:rgba(29,108,242,0.14);--fondo-nodo:rgba(29,108,242,0.32);--fondo-nodo-2:rgba(31,191,131,0.45)}
+body{font-family:"Manrope","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:#ffffff;color:var(--ink);-webkit-font-smoothing:antialiased}
 a{color:inherit}
 button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 input,select{font:inherit;color:inherit}
 
 /* ---------- página ---------- */
-.page{min-height:100vh;display:grid;grid-template-columns:minmax(320px,1fr) auto;gap:56px;align-items:center;max-width:1180px;margin:0 auto;padding:40px 32px}
+.raio-fondo{position:fixed;inset:0;z-index:0;pointer-events:none}
+.page{position:relative;z-index:1;min-height:100vh;display:grid;grid-template-columns:minmax(320px,1fr) auto;gap:56px;align-items:center;max-width:1180px;margin:0 auto;padding:40px 32px}
 .intro .brand{display:flex;align-items:center;gap:12px;margin-bottom:34px}
 .intro .brand img{width:46px}
 .intro .brand b{display:block;font-size:22px;letter-spacing:.08em}
@@ -41,15 +43,30 @@ input,select{font:inherit;color:inherit}
 
 /* ---------- teléfono ---------- */
 .phone{width:380px;height:780px;background:#0b0f17;border-radius:54px;padding:12px;position:relative}
+.phone.grande{width:420px;height:min(860px,calc(100vh - 80px))}
+.phone.tablet{width:640px;height:min(880px,calc(100vh - 80px));border-radius:38px;padding:18px}
+.phone.tablet::before{width:10px;height:10px;top:5px;border-radius:50%;background:#1f2937}
+.phone.tablet .screen{border-radius:22px}
+.phone.tablet .body,.phone.tablet .acc{max-width:560px;width:100%;margin:0 auto}
+.phone-wrap{position:sticky;top:20px;align-self:start;display:flex;flex-direction:column;align-items:center;gap:12px}
+.devsel{display:flex;gap:2px;background:#eef2f8;border-radius:999px;padding:3px}
+.devsel button{font-size:12.5px;font-weight:700;color:#64748b;padding:7px 13px;border-radius:999px}
+.devsel button.on{background:#0b152c;color:#fff}
+.auto{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:14px;font-weight:700;color:var(--ink2);cursor:pointer;max-width:560px}
+.auto input{width:42px;height:24px;appearance:none;-webkit-appearance:none;background:#cbd5e1;border-radius:999px;position:relative;cursor:pointer;flex:none}
+.auto input::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:left .15s}
+.auto input:checked{background:#0d9488}
+.auto input:checked::after{left:21px}
+.auto small{display:block;font-weight:500;color:var(--muted);font-size:12.5px}
 .phone::before{content:"";position:absolute;top:22px;left:50%;transform:translateX(-50%);width:110px;height:30px;border-radius:20px;background:#0b0f17;z-index:5}
 .screen{width:100%;height:100%;background:var(--bg);border-radius:43px;overflow:hidden;position:relative;display:flex;flex-direction:column}
 .status{height:46px;flex:none;position:relative;z-index:4;display:flex;align-items:flex-end;justify-content:space-between;padding:0 28px 6px;font-size:12.5px;font-weight:700}
-.status.dark{color:#fff}
+.status.dark{color:#fff;background:var(--navy1)}
 .view{flex:1;overflow-y:auto;overflow-x:hidden;display:flex;flex-direction:column;scrollbar-width:none}
 .view::-webkit-scrollbar{display:none}
 
 /* ---------- componentes de la app ---------- */
-.hdr{background:linear-gradient(180deg,var(--navy1),var(--navy2));color:#fff;padding:14px 20px 22px;margin-top:-46px;padding-top:60px}
+.hdr{background:linear-gradient(180deg,var(--navy1),var(--navy2));color:#fff;padding:10px 20px 18px;position:sticky;top:0;z-index:3}
 .hdr .k{font-size:10.5px;letter-spacing:.08em;color:var(--sub);font-weight:700}
 .hdr h2{font-size:21px;margin-top:4px;font-weight:800}
 .hdr p{font-size:12.5px;color:var(--sub);margin-top:4px;line-height:1.45}
@@ -191,12 +208,16 @@ canvas{display:block;margin:0 auto}
 .contact b{color:var(--ink)}
 .afoot{text-align:center;font-size:11px;color:var(--muted);line-height:1.6;margin-top:4px}
 
+@media (max-width:1100px){.phone.tablet{width:560px}}
 @media (max-width:900px){
+  .devsel{display:none}
+  .phone.grande,.phone.tablet{width:380px;height:780px;border-radius:54px;padding:12px}
+  .phone-wrap{position:static}
   .page{grid-template-columns:1fr;gap:28px;padding:24px 16px}
   .phone-wrap{justify-self:center}
 }
 @media (max-width:440px){
-  .phone{width:100%;height:calc(100vh - 32px);border-radius:36px;padding:8px}
+  .phone,.phone.grande,.phone.tablet{width:100%;height:calc(100vh - 32px);border-radius:36px;padding:8px}
   .screen{border-radius:30px}
   .phone::before{display:none}
 }
@@ -217,6 +238,7 @@ canvas{display:block;margin:0 auto}
       <li><b>5</b>Declaración académica: cálculo automático del PPS y la TAA.</li>
     </ol>
     <p class="notice"><b>Modo demostración:</b> entra con el modo prueba, código <b>PRUEBA</b> y PIN <b>1234</b>, igual que en la app. Al terminar, tus respuestas se envían <b>una sola vez</b> al panel del investigador como dato de prueba (sin nombres), que no entra al análisis del estudio.</p>
+    <label class="auto"><input type="checkbox" id="auto" checked><span>Llenado automático<small>Los campos ya aparecen completos: solo pulsa «Siguiente». Desactívalo para escribir tú mismo.</small></span></label>
     <div class="links">
       <a class="lnk" href="https://github.com/mija450/RAIO-utea/tree/main" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>Repositorio y APK</a>
       <button class="lnk sec" id="restart" type="button">Reiniciar demo</button>
@@ -225,10 +247,10 @@ canvas{display:block;margin:0 auto}
   </section>
 
   <div class="phone-wrap">
-    <div class="phone">
+    <div class="devsel" role="group" aria-label="Dispositivo"><button type="button" data-dev="" class="on">Celular</button><button type="button" data-dev="grande">Celular grande</button><button type="button" data-dev="tablet">Tablet</button></div>
+    <div class="phone" id="phone">
       <div class="screen" id="screen" data-t="gris">
         <div class="status" id="status"><span id="clock">9:41</span><span>5G ▮▮▮ 100%</span></div>
-        <span class="demo-flag">DEMO</span>
         <div class="view" id="view"></div>
         <div class="toast" id="toast"></div>
       </div>
@@ -281,7 +303,7 @@ function reset(){
   Object.assign(S,{slide:0,codigo:'',pin:'',tema:LS.get('raio_demo_tema')||'gris',acepta:false,edad:'',sexo:'',escuela:ESCUELAS[0],ciclo:'7',
     min:Object.fromEntries(CATS.map(c=>[c,{h:'',m:''}])),resp:Array(12).fill(0),i:0,
     asig:[{n:'Programación móvil',c:4,nota:16},{n:'Base de datos II',c:4,nota:14},{n:'Estadística aplicada',c:3,nota:12},{n:'Ingeniería de software',c:4,nota:15},{n:'Inglés técnico',c:2,nota:10}],
-    declarada:false,envio:null,t0:0});
+    declarada:false,envio:null,t0:0,tFin:0});
   tema(S.tema);
   go('bienvenida');
 }
@@ -311,6 +333,7 @@ function dispositivo(){
   return d;
 }
 const yaEnviado = () => LS.get('raio_demo_enviado');
+const AUTO=()=>{const a=document.getElementById('auto');return !a||a.checked;};
 function tema(t){S.tema=t;LS.set('raio_demo_tema',t);document.getElementById('screen').dataset.t=t;}
 async function enviarDemo(){
   const base = apiBase();
@@ -363,9 +386,9 @@ acceso(){
     <div class="bcard"><img src="assets/raio-icon.png" alt=""><span class="sep"></span><div><b>RAIO</b><span>Research on Academic<br>Interaction and Outcomes</span></div></div>
     <div class="fcard">
       <label class="lbl" for="cod">Código de participante:</label>
-      <div class="ifield">${ICO_ID}<input id="cod" value="${esc(S.codigo)}" placeholder="Ej. EST-001" autocomplete="off"></div>
+      <div class="ifield">${ICO_ID}<input id="cod" value="${esc(S.codigo||(AUTO()?'PRUEBA':''))}" placeholder="Ej. EST-001" autocomplete="off"></div>
       <label class="lbl" for="pin">PIN:</label>
-      <div class="ifield">${ICO_KEY}<input id="pin" type="password" inputmode="numeric" maxlength="4" placeholder="••••" value="${esc(S.pin)}"><button id="eye" aria-label="Mostrar PIN">${ICO_EYE}</button></div>
+      <div class="ifield">${ICO_KEY}<input id="pin" type="password" inputmode="numeric" maxlength="4" placeholder="••••" value="${esc(S.pin||(AUTO()?'1234':''))}"><button id="eye" aria-label="Mostrar PIN">${ICO_EYE}</button></div>
       <p class="err" id="er"></p>
       <button class="btn" id="go">Ingresar</button>
       <hr>
@@ -406,11 +429,13 @@ consentimiento(){
     <label class="check"><input type="checkbox" id="ac" ${S.acepta?'checked':''}> He leído la información y acepto participar voluntariamente en el estudio.</label>
     <button class="btn" id="go" ${S.acepta?'':'disabled'}>Continuar</button>
     <p class="muted" style="text-align:center">Sin consentimiento no se muestran los ítems.</p></div>`;
-  const ac=document.getElementById('ac'),b=document.getElementById('go');
+  if(AUTO()&&!S.acepta){S.acepta=true;}
+  const ac=document.getElementById('ac'),b=document.getElementById('go');ac.checked=S.acepta;b.disabled=!S.acepta;
   ac.onchange=()=>{S.acepta=ac.checked;b.disabled=!ac.checked;};
-  b.onclick=()=>go('datos');
+  b.onclick=()=>{S.t0=Date.now();go('datos');};
 },
 datos(){
+  if(AUTO()){if(!S.edad)S.edad='21';if(!S.sexo)S.sexo='Masculino';}
   $view.innerHTML=hdr('PASO 3 DE 3 · CUESTIONARIO','Datos generales','Solo datos de clasificación, sin información personal.',8)+`
   <div class="body"><div class="card" style="display:grid;gap:12px">
     <div class="row"><div><label class="lbl" for="ed">Edad</label><input class="inp" id="ed" inputmode="numeric" maxlength="2" value="${esc(S.edad)}" placeholder="22"></div>
@@ -429,6 +454,7 @@ datos(){
   };
 },
 tiempo(){
+  if(AUTO()&&CATS.every(c=>S.min[c].h===''&&S.min[c].m==='')){[[1,30],[1,0],[2,0],[0,45],[0,15]].forEach(([h,m],k)=>S.min[CATS[k]]={h:String(h),m:String(m).padStart(2,'0')});}
   $view.innerHTML=hdr('PASO 3 DE 3 · CUESTIONARIO','Tiempo diario de pantalla','Consulta «Bienestar digital» o «Tiempo de uso» en tu celular y anota el promedio diario.',16)+`
   <div class="body"><div class="card" style="display:grid;gap:10px">
     <div class="tm"><span class="hd">CATEGORÍA</span><span class="hd" style="text-align:center">HORAS</span><span class="hd" style="text-align:center">MIN</span></div>
@@ -450,6 +476,7 @@ tiempo(){
 },
 item(){
   const i=S.i,d=DIMS[Math.floor(i/3)];
+  if(AUTO()&&!S.resp[i]){S.resp[i]=[4,4,3,3,4,2,3,2,3,2,2,2][i];}
   $view.innerHTML=hdr('PASO 3 DE 3 · CUESTIONARIO',`Ítem ${i+1} de 12`,'Piensa en tus últimas cuatro semanas de clases presenciales.',16+Math.round((i+1)/12*76))+`
   <div class="body"><div class="card"><div class="item-n">ÍTEM ${i+1}</div><p class="item-t">${ITEMS[i]}</p><span class="dim">${d.n}</span></div>
     <div class="lk">${LIKERT.map((l,k)=>`<button data-v="${k+1}" class="${S.resp[i]===k+1?'on':''}"><b>${k+1}</b>${l}</button>`).join('')}</div>
@@ -467,7 +494,7 @@ revision(){
   <p class="err">${falt.length?`Falta responder: ítem ${falt.join(', ')}.`:''}</p>
   <button class="btn" id="go" ${falt.length?'disabled':''}>${yaEnviado()?'Ver mi resultado':'Enviar respuestas'}</button>${yaEnviado()?'<p class="muted" style="text-align:center">Este dispositivo ya envió su prueba; no se enviará de nuevo.</p>':''}</div>`;
   $view.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{S.i=+b.dataset.k;go('item');});
-  document.getElementById('go').onclick=async(ev)=>{const b=ev.currentTarget;b.disabled=true;b.textContent='Enviando…';const r=await enviarDemo();S.envio=r;toast(r.msg);go('perfil');};
+  document.getElementById('go').onclick=async(ev)=>{const b=ev.currentTarget;b.disabled=true;b.textContent='Enviando…';S.tFin=Date.now();const r=await enviarDemo();S.envio=r;toast(r.msg);go('perfil');};
 },
 perfil(){
   const sc=scores();
@@ -482,6 +509,7 @@ perfil(){
   $view.innerHTML=hdr('RESULTADO','Mi perfil diagnóstico',`Participante ${esc(S.codigo)} · ${esc(S.escuela)} · ciclo ${esc(S.ciclo)}`)+`
   <div class="body">
     ${S.envio?`<div class="card" style="background:${S.envio.ok?'var(--chip)':'rgba(253,186,17,.16)'};color:var(--ink);font-size:13px;font-weight:600">${esc(S.envio.msg)}</div>`:''}
+    ${S.t0&&S.tFin?`<div class="card"><h3>Tu registro</h3><div class="tm" style="grid-template-columns:1fr 1fr 1fr;text-align:center"><div><span class="hd">INICIO</span><p style="font-size:17px;font-weight:800;color:var(--ink)">${hhmm(S.t0)}</p></div><div><span class="hd">FIN</span><p style="font-size:17px;font-weight:800;color:var(--ink)">${hhmm(S.tFin)}</p></div><div><span class="hd">DURACIÓN</span><p style="font-size:17px;font-weight:800;color:var(--ink)">${durTxt(S.tFin-S.t0)}</p></div></div><p class="muted" style="margin-top:6px">${new Date(S.tFin).toLocaleDateString('es-PE',{weekday:'long',day:'2-digit',month:'long',year:'numeric'})}</p></div>`:''}
     <div class="card prof"><div class="ic">${icono}</div><div><h3 style="margin:0">${titulo}</h3><p>${desc}</p></div></div>
     <div class="card"><h3>Tus cuatro dimensiones</h3><canvas id="rd" width="300" height="230"></canvas>
       ${DIMS.map((d,j)=>{const [nv,cl]=nivel(sc[j]);return `<div class="dimrow"><div class="t"><span>${d.n}</span><span>${sc[j]}/15 <span class="chip ${d.good?'':cl}">${nv}</span></span></div><div class="tr"><i style="width:${(sc[j]-3)/12*100}%;background:${d.c}"></i></div></div>`;}).join('')}
@@ -541,6 +569,8 @@ declaracion(){
   };
 }
 };
+function hhmm(t){return new Date(t).toLocaleTimeString('es-PE',{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});}
+function durTxt(ms){const s=Math.round(ms/1000);return Math.floor(s/60)+' min '+String(s%60).padStart(2,'0')+' s';}
 function calc(){const cr=S.asig.reduce((a,s)=>a+(+s.c||0),0);const pps=cr?S.asig.reduce((a,s)=>a+(+s.nota||0)*(+s.c||0),0)/cr:0;const taa=S.asig.length?S.asig.filter(s=>s.nota>=11).length/S.asig.length*100:0;return {pps,taa};}
 function radar(cv,sc){
   const g=cv.getContext('2d'),W=cv.width,H=cv.height,cx=W/2,cy=H/2+4,r=82,n=4;
@@ -562,8 +592,137 @@ function qr(){ // patrón decorativo tipo QR (no codifica datos reales)
 function tick(){const d=new Date();document.getElementById('clock').textContent=d.getHours()+':'+String(d.getMinutes()).padStart(2,'0');}
 tick();setInterval(tick,30000);
 document.getElementById('restart').onclick=reset;
+document.querySelectorAll('[data-dev]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-dev]').forEach(x=>x.classList.toggle('on',x===b));document.getElementById('phone').className='phone'+(b.dataset.dev?' '+b.dataset.dev:'');LS.set('raio_demo_disp',b.dataset.dev);});
+(()=>{const d=LS.get('raio_demo_disp');const b=d!==null&&document.querySelector(`[data-dev="${d}"]`);if(b)b.click();})();
+(()=>{const a=document.getElementById('auto');const v=LS.get('raio_demo_auto');if(v!==null)a.checked=v==='1';a.onchange=()=>{LS.set('raio_demo_auto',a.checked?'1':'0');if(S.view==='acceso'){S.codigo='';S.pin='';R.acceso();}};})();
 reset();
 })();
+</script>
+<script>
+// RAIO · fondo animado de la consola (círculos suaves y red de nodos, como en la app)
+(() => {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const canvas = document.createElement('canvas');
+  canvas.className = 'raio-fondo';
+  canvas.setAttribute('aria-hidden', 'true');
+  document.body.prepend(canvas);
+  const ctx = canvas.getContext('2d');
+
+  let w = 0;
+  let h = 0;
+  let dpr = 1;
+  let blobs = [];
+  let nodes = [];
+
+  const css = (name, fb) => getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fb;
+
+  function rand(a, b) { return a + Math.random() * (b - a); }
+
+  function setup() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = window.innerWidth;
+    h = window.innerHeight;
+    canvas.width = w * dpr;
+    canvas.height = h * dpr;
+    canvas.style.width = w + 'px';
+    canvas.style.height = h + 'px';
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const base = Math.max(w, h);
+    blobs = [
+      { x: w * 0.12, y: h * 0.28, r: base * 0.26 },
+      { x: w * 0.92, y: h * 0.55, r: base * 0.2 },
+      { x: w * 0.3, y: h * 1.02, r: base * 0.24 },
+    ].map((b) => ({ ...b, vx: rand(-0.06, 0.06), vy: rand(-0.05, 0.05) }));
+    const count = Math.round(Math.min(34, Math.max(14, (w * h) / 52000)));
+    nodes = Array.from({ length: count }, () => ({
+      x: rand(0, w), y: rand(0, h),
+      vx: rand(-0.12, 0.12), vy: rand(-0.12, 0.12),
+      r: rand(3, 7),
+      shape: Math.random() < 0.35 ? 'sq' : 'ci',
+      fill: Math.random() < 0.25,
+    }));
+  }
+
+  function draw() {
+    const blob = css('--fondo-blob', 'rgba(29,108,242,0.07)');
+    const line = css('--fondo-linea', 'rgba(29,108,242,0.16)');
+    const dot = css('--fondo-nodo', 'rgba(29,108,242,0.35)');
+    const mint = css('--fondo-nodo-2', 'rgba(31,191,131,0.45)');
+    ctx.clearRect(0, 0, w, h);
+
+    for (const b of blobs) {
+      ctx.beginPath();
+      ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2);
+      ctx.fillStyle = blob;
+      ctx.fill();
+    }
+
+    const max = 150;
+    ctx.lineWidth = 1;
+    for (let i = 0; i < nodes.length; i++) {
+      for (let j = i + 1; j < nodes.length; j++) {
+        const a = nodes[i];
+        const b = nodes[j];
+        const d = Math.hypot(a.x - b.x, a.y - b.y);
+        if (d < max) {
+          ctx.globalAlpha = 1 - d / max;
+          ctx.strokeStyle = line;
+          ctx.beginPath();
+          ctx.moveTo(a.x, a.y);
+          ctx.lineTo(b.x, b.y);
+          ctx.stroke();
+        }
+      }
+    }
+    ctx.globalAlpha = 1;
+    for (const n of nodes) {
+      ctx.strokeStyle = n.fill ? mint : dot;
+      ctx.fillStyle = mint;
+      ctx.lineWidth = 1.4;
+      ctx.beginPath();
+      if (n.shape === 'sq') ctx.rect(n.x - n.r, n.y - n.r, n.r * 2, n.r * 2);
+      else ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+      if (n.fill) ctx.fill(); else ctx.stroke();
+    }
+  }
+
+  function step() {
+    for (const b of blobs) {
+      b.x += b.vx; b.y += b.vy;
+      if (b.x < -b.r * 0.3 || b.x > w + b.r * 0.3) b.vx *= -1;
+      if (b.y < -b.r * 0.3 || b.y > h + b.r * 0.3) b.vy *= -1;
+    }
+    for (const n of nodes) {
+      n.x += n.vx; n.y += n.vy;
+      if (n.x < 0 || n.x > w) n.vx *= -1;
+      if (n.y < 0 || n.y > h) n.vy *= -1;
+    }
+  }
+
+  let raf = 0;
+  function loop() {
+    step();
+    draw();
+    raf = requestAnimationFrame(loop);
+  }
+
+  setup();
+  draw();
+  if (!reduce) loop();
+
+  let t;
+  window.addEventListener('resize', () => {
+    clearTimeout(t);
+    t = setTimeout(() => { setup(); draw(); }, 150);
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (reduce) return;
+    if (document.hidden) cancelAnimationFrame(raf);
+    else loop();
+  });
+  new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+})();
+
 </script>
 </body>
 </html>
