@@ -50,26 +50,26 @@ input,select{font:inherit;color:inherit}
 
 /* ---------- componentes de la app ---------- */
 .hdr{background:linear-gradient(180deg,var(--navy1),var(--navy2));color:#fff;padding:14px 20px 22px;margin-top:-46px;padding-top:60px}
-.hdr .k{font-size:10.5px;letter-spacing:.08em;color:#d0ddf5;font-weight:700}
+.hdr .k{font-size:10.5px;letter-spacing:.08em;color:var(--sub);font-weight:700}
 .hdr h2{font-size:21px;margin-top:4px;font-weight:800}
-.hdr p{font-size:12.5px;color:#d0ddf5;margin-top:4px;line-height:1.45}
+.hdr p{font-size:12.5px;color:var(--sub);margin-top:4px;line-height:1.45}
 .hdr .bar{height:5px;border-radius:9px;background:rgba(255,255,255,.18);margin-top:14px;overflow:hidden}
-.hdr .bar i{display:block;height:100%;background:var(--cyan);border-radius:9px;transition:width .25s}
+.hdr .bar i{display:block;height:100%;background:var(--bar);border-radius:9px;transition:width .25s}
 .body{padding:18px 18px 22px;display:flex;flex-direction:column;gap:14px;flex:1}
 .card{background:var(--surface);border-radius:18px;padding:16px}
 .card h3{font-size:15px;font-weight:800;margin-bottom:6px}
 .card p,.card li{font-size:13px;color:var(--ink2);line-height:1.55}
 .lbl{font-size:12.5px;font-weight:700;color:var(--ink2);margin-bottom:6px;display:block}
-.inp{width:100%;height:46px;border-radius:12px;background:var(--input);border:0;padding:0 14px;font-size:15px;outline:none}
-.inp:focus{background:#e1e9f6}
-.btn{height:50px;border-radius:999px;background:var(--cyan);color:#fff;font-weight:800;font-size:15.5px;width:100%}
-.btn:disabled{background:#b9c6d8}
+.inp{width:100%;height:46px;border-radius:12px;background:var(--input);border:0;padding:0 14px;font-size:15px;outline:none;color:var(--ink)}
+.inp:focus{background:var(--input-f)}
+.btn{height:50px;border-radius:999px;background:var(--btn);color:var(--btn-fg);font-weight:800;font-size:15.5px;width:100%}
+.btn:disabled{opacity:.45}
 .btn.ghost{background:var(--alt);color:var(--primary)}
 .row{display:flex;gap:10px}
 .row>*{flex:1}
 .err{color:var(--red);font-size:12.5px;min-height:16px}
 .muted{color:var(--muted);font-size:12px;line-height:1.5}
-.chip{display:inline-block;font-size:11px;font-weight:800;padding:4px 9px;border-radius:999px;background:#ccfbf1;color:#0f766e}
+.chip{display:inline-block;font-size:11px;font-weight:800;padding:4px 9px;border-radius:999px;background:var(--chip);color:var(--chip-fg)}
 .chip.amber{background:#fef3c7;color:#92400e}
 .chip.red{background:#fee2e2;color:#991b1b}
 
@@ -78,12 +78,12 @@ input,select{font:inherit;color:inherit}
 .wel .logo{width:92px;height:92px;border-radius:26px;background:rgba(255,255,255,.08);display:grid;place-items:center;margin:26px auto 26px}
 .wel .logo img{width:60px}
 .wel h2{font-size:26px;line-height:1.2;font-weight:800;text-align:center}
-.wel h2 em{font-style:normal;color:var(--cyan)}
-.wel p{font-size:14px;color:#d0ddf5;line-height:1.6;text-align:center;margin-top:12px}
+.wel h2 em{font-style:normal;color:var(--bar)}
+.wel p{font-size:14px;color:var(--sub);line-height:1.6;text-align:center;margin-top:12px}
 .dots{display:flex;gap:7px;justify-content:center;margin:auto 0 18px}
 .dots i{width:8px;height:8px;border-radius:9px;background:rgba(255,255,255,.3);transition:width .2s}
-.dots i.on{width:22px;background:var(--cyan)}
-.wel .skip{color:#d0ddf5;font-size:13px;margin-top:12px;align-self:center}
+.dots i.on{width:22px;background:var(--bar)}
+.wel .skip{color:var(--sub);font-size:13px;margin-top:12px;align-self:center}
 
 /* consentimiento */
 .check{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--ink2);line-height:1.5}
@@ -94,10 +94,10 @@ input,select{font:inherit;color:inherit}
 .item-t{font-size:17px;font-weight:700;line-height:1.45;margin:6px 0 4px}
 .dim{font-size:12px;color:var(--muted)}
 .lk{display:grid;gap:9px}
-.lk button{display:flex;align-items:center;gap:12px;background:var(--surface);border-radius:14px;padding:13px 14px;text-align:left;font-size:14.5px;font-weight:600}
+.lk button{color:var(--ink);display:flex;align-items:center;gap:12px;background:var(--surface);border-radius:14px;padding:13px 14px;text-align:left;font-size:14.5px;font-weight:600}
 .lk button b{width:30px;height:30px;border-radius:9px;background:var(--alt);display:grid;place-items:center;font-size:13.5px;color:var(--primary);flex:none}
-.lk button.on{background:var(--primary);color:#fff}
-.lk button.on b{background:var(--cyan);color:#fff}
+.lk button.on{background:var(--on);color:var(--on-fg)}
+.lk button.on b{background:var(--bar);color:#0b152c}
 
 /* tiempo */
 .tm{display:grid;grid-template-columns:1fr 64px 64px;gap:8px;align-items:center}
@@ -115,7 +115,7 @@ input,select{font:inherit;color:inherit}
 canvas{display:block;margin:0 auto}
 .rec{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--alt)}
 .rec:first-of-type{border-top:0}
-.rec i{flex:none;width:28px;height:28px;border-radius:9px;background:#ccfbf1;color:#0f766e;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:13px}
+.rec i{flex:none;width:28px;height:28px;border-radius:9px;background:var(--chip);color:var(--chip-fg);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:13px}
 .rec b{display:block;font-size:13.5px}
 .rec span{font-size:12.5px;color:var(--ink2);line-height:1.5}
 
@@ -142,7 +142,54 @@ canvas{display:block;margin:0 auto}
 
 .toast{position:absolute;left:16px;right:16px;bottom:22px;background:#0b152c;color:#fff;font-size:13px;padding:12px 14px;border-radius:14px;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none;z-index:9}
 .toast.on{opacity:1;transform:none}
-.demo-flag{position:absolute;top:52px;right:16px;z-index:6;background:var(--amber);color:#fff;font-size:10px;font-weight:800;letter-spacing:.06em;padding:3px 8px;border-radius:999px}
+.demo-flag{position:absolute;top:16px;left:82px;right:auto;z-index:6;background:var(--amber);color:#fff;font-size:10px;font-weight:800;letter-spacing:.06em;padding:3px 8px;border-radius:999px}
+
+
+/* ---------- temas de la app (RaioPalette: claro, gris, oscuro) ---------- */
+.screen{--bg:#f3f6fb;--surface:#fff;--alt:#e7eef8;--input:#ebf0f8;--input-f:#e1e9f6;--line:#d2dceb;--navy1:#061539;--navy2:#0e295c;--sub:#d0ddf5;
+  --primary:#0f2d6b;--teal:#0d9488;--ink:#0b152c;--ink2:#3e4c63;--muted:#64748b;--btn:#0f2d6b;--btn-fg:#fff;--on:#0f2d6b;--on-fg:#fff;--bar:#0fb2c9;
+  --chip:rgba(13,148,136,.14);--chip-fg:#0f766e;--deco:rgba(15,45,107,.05);--seg:#e2e8f2;--seg-on:#fff;color:var(--ink)}
+.screen[data-t="gris"]{--bg:#35383e;--surface:#43474f;--alt:#525761;--input:#2c2f35;--input-f:#26292e;--line:#5e6470;--navy1:#22252a;--navy2:#2f333b;--sub:#d1d5db;
+  --primary:#e5e7eb;--teal:#03e0af;--ink:#f9fafb;--ink2:#d1d5db;--muted:#b0b7c3;--btn:#e5e7eb;--btn-fg:#1f2226;--on:#e5e7eb;--on-fg:#1f2226;--bar:#03e0af;
+  --chip:rgba(3,224,175,.16);--chip-fg:#5eead4;--deco:rgba(255,255,255,.045);--seg:#2c2f35;--seg-on:#e5e7eb}
+.screen[data-t="oscuro"]{--bg:#070b14;--surface:#111827;--alt:#1e293b;--input:#172033;--input-f:#1b2740;--line:#2a384e;--navy1:#030712;--navy2:#0f172a;--sub:#94a3b8;
+  --primary:#38bdf8;--teal:#03e0af;--ink:#f8fafc;--ink2:#cbd5e1;--muted:#94a3b8;--btn:#38bdf8;--btn-fg:#04121f;--on:#38bdf8;--on-fg:#04121f;--bar:#03e0af;
+  --chip:rgba(3,224,175,.14);--chip-fg:#5eead4;--deco:rgba(56,189,248,.05);--seg:#172033;--seg-on:#38bdf8}
+.screen::before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;left:-150px;bottom:40px;background:var(--deco);z-index:0;pointer-events:none}
+.screen::after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;right:-90px;top:120px;background:var(--deco);z-index:0;pointer-events:none}
+.view{position:relative;z-index:1}
+.status{color:var(--ink)}
+/* acceso como en la app */
+.acc{padding:6px 20px 22px;display:flex;flex-direction:column;gap:14px}
+.acc-top{display:flex;align-items:center;justify-content:space-between}
+.back{width:40px;height:40px;border-radius:50%;background:var(--surface);color:var(--ink);font-size:18px;display:grid;place-items:center}
+.seg{display:flex;background:var(--seg);border-radius:999px;padding:3px}
+.seg button{font-size:12px;font-weight:700;color:var(--muted);padding:6px 11px;border-radius:999px}
+.seg button.on{background:var(--seg-on);color:var(--on-fg)}
+.screen[data-t="claro"] .seg button.on{color:var(--primary)}
+.uni{display:flex;align-items:center;justify-content:center;gap:10px}
+.uni img{width:40px;height:auto}
+.uni .sep,.bcard .sep{width:1px;align-self:stretch;background:var(--line)}
+.uni b{display:block;font-size:14px;line-height:1.2}
+.uni span{font-size:12px;color:var(--muted)}
+.pillk{align-self:center;background:var(--surface);color:var(--ink);font-size:10.5px;font-weight:800;letter-spacing:.06em;padding:7px 14px;border-radius:999px}
+.bcard{display:flex;align-items:center;justify-content:center;gap:12px;background:var(--surface);border-radius:20px;padding:16px}
+.bcard img{width:42px}
+.bcard b{display:block;font-size:26px;font-weight:800;letter-spacing:.04em;line-height:1}
+.bcard span{font-size:11.5px;color:var(--muted);line-height:1.3;display:block;margin-top:4px}
+.fcard{background:var(--surface);border-radius:20px;padding:18px 16px;display:flex;flex-direction:column;gap:10px;opacity:.97}
+.fcard .lbl{margin:0;color:var(--ink)}
+.ifield{display:flex;align-items:center;gap:10px;background:var(--input);border-radius:14px;padding:0 14px;height:50px}
+.ifield svg{width:20px;height:20px;color:var(--muted);flex:none}
+.ifield input{flex:1;min-width:0;border:0;background:transparent;outline:none;font-size:15px;color:var(--ink);letter-spacing:.04em}
+.ifield input::placeholder{color:var(--muted)}
+.ifield button{color:var(--muted);display:grid;place-items:center}
+.fcard hr{border:0;height:1px;background:var(--line);margin:4px 0}
+.btn.dark{background:var(--input);color:var(--ink);display:flex;align-items:center;justify-content:center;gap:10px;font-size:14.5px;border-radius:14px;height:48px}
+.btn.dark svg{width:20px;height:20px}
+.contact{text-align:center;font-size:12px;color:var(--muted);line-height:1.6}
+.contact b{color:var(--ink)}
+.afoot{text-align:center;font-size:11px;color:var(--muted);line-height:1.6;margin-top:4px}
 
 @media (max-width:900px){
   .page{grid-template-columns:1fr;gap:28px;padding:24px 16px}
@@ -163,13 +210,13 @@ canvas{display:block;margin:0 auto}
     <h1>Prueba cómo funciona la app RAIO</h1>
     <p class="lead">RAIO es una aplicación móvil que registra cómo los estudiantes universitarios usan el celular durante las clases y lo relaciona con su rendimiento académico (PPS y TAA). Recorre el flujo completo en el teléfono de la derecha, sin instalar nada.</p>
     <ol class="steps">
-      <li><b>1</b>Ingreso con código y PIN, sin nombres (seudonimizado).</li>
+      <li><b>1</b>Ingreso con código y PIN (o QR), sin nombres (seudonimizado).</li>
       <li><b>2</b>Consentimiento informado y datos generales.</li>
       <li><b>3</b>Tiempo diario de pantalla y cuestionario de 12 ítems (Likert 1–5).</li>
       <li><b>4</b>Perfil en cuatro dimensiones con recomendaciones.</li>
       <li><b>5</b>Declaración académica: cálculo automático del PPS y la TAA.</li>
     </ol>
-    <p class="notice"><b>Modo demostración:</b> todos los datos son ficticios y no se envía nada a ningún servidor. Usa el código <b>DEMO-001</b> y el PIN <b>123456</b>.</p>
+    <p class="notice"><b>Modo demostración:</b> entra con el modo prueba, código <b>PRUEBA</b> y PIN <b>1234</b>, igual que en la app. Al terminar, tus respuestas se envían <b>una sola vez</b> al panel del investigador como dato de prueba (sin nombres), que no entra al análisis del estudio.</p>
     <div class="links">
       <a class="lnk" href="https://github.com/mija450/RAIO-utea/tree/main" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>Repositorio y APK</a>
       <button class="lnk sec" id="restart" type="button">Reiniciar demo</button>
@@ -179,7 +226,7 @@ canvas{display:block;margin:0 auto}
 
   <div class="phone-wrap">
     <div class="phone">
-      <div class="screen">
+      <div class="screen" id="screen" data-t="gris">
         <div class="status" id="status"><span id="clock">9:41</span><span>5G ▮▮▮ 100%</span></div>
         <span class="demo-flag">DEMO</span>
         <div class="view" id="view"></div>
@@ -189,6 +236,14 @@ canvas{display:block;margin:0 auto}
   </div>
 </main>
 
+<script>
+/* ===== Servidor del panel RAIO =====
+   Pon aquí la dirección pública HTTPS de tu API (por ejemplo, la de ngrok):
+   window.RAIO_API_URL = 'https://xxxx.ngrok-free.app/Raio_ultimo/RAIO/backend/public/api/v1';
+   Si la dejas vacía, la demo solo funciona sin enviar datos (o envía sola si se abre
+   desde tu propio servidor, en backend/public/demo/). También acepta ?api=URL. */
+window.RAIO_API_URL = window.RAIO_API_URL || '';
+</script>
 <script>
 (() => {
 'use strict';
@@ -223,10 +278,11 @@ const RECS = {
 };
 const S = {}; // estado
 function reset(){
-  Object.assign(S,{slide:0,codigo:'DEMO-001',pin:'',acepta:false,edad:'',sexo:'',escuela:ESCUELAS[0],ciclo:'7',
+  Object.assign(S,{slide:0,codigo:'',pin:'',tema:LS.get('raio_demo_tema')||'gris',acepta:false,edad:'',sexo:'',escuela:ESCUELAS[0],ciclo:'7',
     min:Object.fromEntries(CATS.map(c=>[c,{h:'',m:''}])),resp:Array(12).fill(0),i:0,
     asig:[{n:'Programación móvil',c:4,nota:16},{n:'Base de datos II',c:4,nota:14},{n:'Estadística aplicada',c:3,nota:12},{n:'Ingeniería de software',c:4,nota:15},{n:'Inglés técnico',c:2,nota:10}],
-    declarada:false});
+    declarada:false,envio:null,t0:0});
+  tema(S.tema);
   go('bienvenida');
 }
 const $view = document.getElementById('view');
@@ -235,9 +291,50 @@ let toastT;
 function toast(t){const e=document.getElementById('toast');e.textContent=t;e.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>e.classList.remove('on'),2200);}
 const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function hdr(k,t,p,prog){return `<div class="hdr"><div class="k">${k}</div><h2>${t}</h2>${p?`<p>${p}</p>`:''}${prog!=null?`<div class="bar"><i style="width:${prog}%"></i></div>`:''}</div>`;}
-function go(v){S.view=v;$status.classList.toggle('dark',true);$view.scrollTop=0;R[v]();}
+function go(v){S.view=v;$status.classList.toggle('dark',v!=='acceso');$view.scrollTop=0;R[v]();}
 function scores(){return DIMS.map((d,j)=>S.resp.slice(j*3,j*3+3).reduce((a,b)=>a+b,0));}
 function nivel(x){return x<=7?['Bajo','']:x<=11?['Medio','amber']:['Alto','red'];}
+
+const LS = { get(k){ try { return localStorage.getItem(k); } catch { return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch {} } };
+function apiBase(){
+  const q = new URLSearchParams(location.search).get('api');
+  if (q) { LS.set('raio_demo_api', q); }
+  const u = q || LS.get('raio_demo_api') || window.RAIO_API_URL;
+  if (u) return u.replace(/\/+$/,'');
+  const i = location.pathname.indexOf('/backend/public/');
+  if (i >= 0 && location.protocol.startsWith('http')) return location.origin + location.pathname.slice(0, i) + '/backend/public/api/v1';
+  return '';
+}
+function dispositivo(){
+  let d = LS.get('raio_demo_dispositivo');
+  if (!d) { d = (crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + '-' + Math.random().toString(36).slice(2) + '-' + Math.random().toString(36).slice(2)); LS.set('raio_demo_dispositivo', d); }
+  return d;
+}
+const yaEnviado = () => LS.get('raio_demo_enviado');
+function tema(t){S.tema=t;LS.set('raio_demo_tema',t);document.getElementById('screen').dataset.t=t;}
+async function enviarDemo(){
+  const base = apiBase();
+  if (yaEnviado()) return {ok:false, msg:`Ya enviaste tu prueba (${yaEnviado()}). Solo se permite un envío por dispositivo; tu resultado se muestra igual.`};
+  if (!base) return {ok:false, msg:'Demo sin servidor configurado: tu resultado se muestra solo aquí.'};
+  const body = {
+    dispositivo: dispositivo(), origen: 'web',
+    duracion_seg: Math.round((Date.now() - (S.t0 || Date.now())) / 1000),
+    variables_control: {
+      sexo: S.sexo.toLowerCase(), edad: +S.edad, escuela: S.escuela, ciclo: +S.ciclo, trabaja: false, tiempo_consultado: true,
+      tiempo: Object.fromEntries(CATS.map((c,k)=>[['academico','comunicacion','redes_sociales','entretenimiento','otros'][k], {horas:+S.min[c].h||0, minutos:+S.min[c].m||0}]))
+    },
+    respuestas: S.resp.map((v,k)=>({numero:k+1, valor:v}))
+  };
+  try {
+    const r = await fetch(base + '/demo/envio', {method:'POST', headers:{'Content-Type':'application/json','ngrok-skip-browser-warning':'1'}, body: JSON.stringify(body)});
+    const j = await r.json().catch(()=>({}));
+    const data = j.data || j;
+    if (r.ok) { LS.set('raio_demo_enviado', data.codigo || 'enviado'); return {ok:true, msg:`¡Enviado al panel como ${data.codigo}! (dato de prueba)`}; }
+    const err = j.error || data.error || {};
+    if (err.codigo === 'DEMO_YA_ENVIADA') LS.set('raio_demo_enviado', 'enviado');
+    return {ok:false, msg: err.mensaje || j.mensaje || ('No se pudo enviar (error ' + r.status + ').')};
+  } catch { return {ok:false, msg:'No se pudo conectar con el servidor. Tu resultado se muestra solo aquí.'}; }
+}
 
 const R = {
 bienvenida(){
@@ -253,26 +350,48 @@ bienvenida(){
   const sk=document.getElementById('sk'); if(sk) sk.onclick=()=>go('acceso');
 },
 acceso(){
-  $view.innerHTML=hdr('PASO 1 DE 3 · ACCESO DEL PARTICIPANTE','Ingresa a RAIO','Usa el código y el PIN de tu tarjeta de participante.')+`
-  <div class="body"><div class="card">
-    <label class="lbl" for="cod">Código de participante</label><input class="inp" id="cod" value="${esc(S.codigo)}" autocomplete="off">
-    <div style="height:12px"></div>
-    <label class="lbl" for="pin">PIN (6 dígitos)</label><input class="inp" id="pin" inputmode="numeric" maxlength="6" placeholder="••••••" value="${esc(S.pin)}">
-    <p class="err" id="er"></p>
-    <button class="btn" id="go">Ingresar</button>
-    <p class="muted" style="margin-top:10px;text-align:center">Demo: código <b>DEMO-001</b> · PIN <b>123456</b></p>
-  </div>
-  <button class="btn ghost" id="qr">Escanear código QR</button>
-  <p class="muted" style="text-align:center">RAIO no solicita nombres, DNI, correo ni teléfono.</p></div>`;
-  document.getElementById('qr').onclick=()=>{S.pin='123456';toast('QR leído: DEMO-001');R.acceso();};
-  document.getElementById('go').onclick=()=>{
-    S.codigo=document.getElementById('cod').value.trim().toUpperCase(); S.pin=document.getElementById('pin').value.trim();
+  const ICO_ID='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="15" rx="2.5"/><circle cx="9" cy="11.5" r="2.2"/><path d="M5.8 17c.6-1.8 1.8-2.7 3.2-2.7s2.6.9 3.2 2.7M14.5 10h4M14.5 13.5h3M9 5V3.5h6V5"/></svg>';
+  const ICO_KEY='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17.5 12v3M20.5 12v2.2"/></svg>';
+  const ICO_EYE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>';
+  const ICO_QR='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V5a2 2 0 0 1 2-2h3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3"/><rect x="7" y="7" width="4" height="4" rx=".5"/><rect x="13" y="13" width="4" height="4" rx=".5"/><path d="M13 7h4v2M7 13v4h2"/></svg>';
+  const ICO_LAB='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7.5 15h9"/></svg>';
+  $view.innerHTML=`<div class="acc">
+    <div class="acc-top"><button class="back" id="bk" aria-label="Volver">←</button>
+      <div class="seg">${['claro','gris','oscuro'].map(t=>`<button data-th="${t}" class="${S.tema===t?'on':''}">${t[0].toUpperCase()+t.slice(1)}</button>`).join('')}</div></div>
+    <div class="uni"><img src="assets/utea.png" alt="Escudo UTEA"><span class="sep"></span><div><b>Universidad Tecnológica<br>de los Andes</b><span>Filial Cusco</span></div></div>
+    <div class="pillk">PASO 1 DE 3 · ACCESO DEL PARTICIPANTE</div>
+    <div class="bcard"><img src="assets/raio-icon.png" alt=""><span class="sep"></span><div><b>RAIO</b><span>Research on Academic<br>Interaction and Outcomes</span></div></div>
+    <div class="fcard">
+      <label class="lbl" for="cod">Código de participante:</label>
+      <div class="ifield">${ICO_ID}<input id="cod" value="${esc(S.codigo)}" placeholder="Ej. EST-001" autocomplete="off"></div>
+      <label class="lbl" for="pin">PIN:</label>
+      <div class="ifield">${ICO_KEY}<input id="pin" type="password" inputmode="numeric" maxlength="4" placeholder="••••" value="${esc(S.pin)}"><button id="eye" aria-label="Mostrar PIN">${ICO_EYE}</button></div>
+      <p class="err" id="er"></p>
+      <button class="btn" id="go">Ingresar</button>
+      <hr>
+      <button class="btn dark" id="qr">${ICO_QR}Escanear código QR</button>
+      <button class="btn dark" id="mp">${ICO_LAB}Modo prueba (PRUEBA · 1234)</button>
+      <p class="contact">¿No tienes código o PIN? Comunícate con el administrador:<br>✉ <b>raiocuscoperu@gmail.com</b></p>
+    </div>
+    <p class="afoot">© 2026. Reservados Todos los Derechos.<br>RAIO · Escuela Profesional de Ingeniería de Sistemas e Informática</p>
+  </div>`;
+  $view.querySelectorAll('[data-th]').forEach(b=>b.onclick=()=>{S.codigo=document.getElementById('cod').value;S.pin=document.getElementById('pin').value;tema(b.dataset.th);R.acceso();});
+  document.getElementById('bk').onclick=()=>{S.slide=0;go('bienvenida');};
+  const pin=document.getElementById('pin');
+  document.getElementById('eye').onclick=()=>{pin.type=pin.type==='password'?'text':'password';};
+  const entrar=()=>{
+    S.codigo=document.getElementById('cod').value.trim().toUpperCase(); S.pin=pin.value.trim();
     const er=document.getElementById('er');
     if(!S.codigo){er.textContent='Ingresa tu código de participante.';return;}
-    if(!/^\d{6}$/.test(S.pin)){er.textContent='El PIN tiene 6 dígitos.';return;}
-    if(S.codigo!=='DEMO-001'||S.pin!=='123456'){er.textContent='Código o PIN incorrectos. En la demo usa DEMO-001 / 123456.';return;}
+    if(!/^\d{4}$/.test(S.pin)){er.textContent='Ingresa el PIN de 4 dígitos.';return;}
+    if(S.codigo!=='PRUEBA'||S.pin!=='1234'){er.textContent='En esta demo usa el modo prueba: código PRUEBA y PIN 1234.';return;}
     go('consentimiento');
   };
+  document.getElementById('go').onclick=entrar;
+  pin.onkeydown=e=>{if(e.key==='Enter')entrar();};
+  const auto=(m)=>{document.getElementById('cod').value='PRUEBA';pin.value='1234';toast(m);setTimeout(entrar,350);};
+  document.getElementById('qr').onclick=()=>auto('QR leído: PRUEBA');
+  document.getElementById('mp').onclick=()=>auto('Modo prueba activado');
 },
 consentimiento(){
   $view.innerHTML=hdr('PASO 2 DE 3 · CONSENTIMIENTO','Consentimiento informado','Universidad Tecnológica de los Andes · Filial Cusco · 2026-II')+`
@@ -295,7 +414,7 @@ datos(){
   $view.innerHTML=hdr('PASO 3 DE 3 · CUESTIONARIO','Datos generales','Solo datos de clasificación, sin información personal.',8)+`
   <div class="body"><div class="card" style="display:grid;gap:12px">
     <div class="row"><div><label class="lbl" for="ed">Edad</label><input class="inp" id="ed" inputmode="numeric" maxlength="2" value="${esc(S.edad)}" placeholder="22"></div>
-    <div><label class="lbl" for="sx">Sexo</label><select class="inp" id="sx"><option value="">Elegir</option>${['Masculino','Femenino','Prefiero no decirlo'].map(o=>`<option ${S.sexo===o?'selected':''}>${o}</option>`).join('')}</select></div></div>
+    <div><label class="lbl" for="sx">Sexo</label><select class="inp" id="sx"><option value="">Elegir</option>${['Masculino','Femenino'].map(o=>`<option ${S.sexo===o?'selected':''}>${o}</option>`).join('')}</select></div></div>
     <div><label class="lbl" for="es">Escuela profesional</label><select class="inp" id="es">${ESCUELAS.map(o=>`<option ${S.escuela===o?'selected':''}>${o}</option>`).join('')}</select></div>
     <div><label class="lbl" for="ci">Ciclo</label><select class="inp" id="ci">${Array.from({length:10},(_,k)=>`<option ${S.ciclo==k+1?'selected':''}>${k+1}</option>`).join('')}</select></div>
     <p class="err" id="er"></p></div>
@@ -326,7 +445,7 @@ tiempo(){
     const er=document.getElementById('er');
     for(const c of CATS){const h=S.min[c].h,m=S.min[c].m;if(h===''&&m===''){er.textContent='Completa cada categoría (usa 0 si no aplica).';return;}if((+m||0)>59||(+h||0)>24){er.textContent='Los minutos van de 0 a 59 y las horas de 0 a 24.';return;}}
     if(upd()>1440){er.textContent='El total diario no puede superar 24 horas.';return;}
-    S.i=0;go('item');
+    S.i=0;S.t0=S.t0||Date.now();go('item');
   };
 },
 item(){
@@ -346,9 +465,9 @@ revision(){
     ${S.resp.map((v,k)=>`<button class="tile" data-k="${k}" style="padding:10px 12px;background:var(--bg)"><div style="min-width:0"><b style="font-size:13px">Ítem ${k+1}</b><span style="display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${ITEMS[k]}</span></div><span class="chip ${v?'':'red'}" style="margin-left:auto;flex:none">${v?LIKERT[v-1]:'Falta'}</span></button>`).join('')}
   </div>
   <p class="err">${falt.length?`Falta responder: ítem ${falt.join(', ')}.`:''}</p>
-  <button class="btn" id="go" ${falt.length?'disabled':''}>Enviar respuestas</button></div>`;
+  <button class="btn" id="go" ${falt.length?'disabled':''}>${yaEnviado()?'Ver mi resultado':'Enviar respuestas'}</button>${yaEnviado()?'<p class="muted" style="text-align:center">Este dispositivo ya envió su prueba; no se enviará de nuevo.</p>':''}</div>`;
   $view.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{S.i=+b.dataset.k;go('item');});
-  document.getElementById('go').onclick=()=>{toast('Respuestas guardadas (modo demo: no se envió nada)');go('perfil');};
+  document.getElementById('go').onclick=async(ev)=>{const b=ev.currentTarget;b.disabled=true;b.textContent='Enviando…';const r=await enviarDemo();S.envio=r;toast(r.msg);go('perfil');};
 },
 perfil(){
   const sc=scores();
@@ -362,6 +481,7 @@ perfil(){
   let tot=0;CATS.forEach(c=>{tot+=(+S.min[c].h||0)*60+(+S.min[c].m||0);});
   $view.innerHTML=hdr('RESULTADO','Mi perfil diagnóstico',`Participante ${esc(S.codigo)} · ${esc(S.escuela)} · ciclo ${esc(S.ciclo)}`)+`
   <div class="body">
+    ${S.envio?`<div class="card" style="background:${S.envio.ok?'var(--chip)':'rgba(253,186,17,.16)'};color:var(--ink);font-size:13px;font-weight:600">${esc(S.envio.msg)}</div>`:''}
     <div class="card prof"><div class="ic">${icono}</div><div><h3 style="margin:0">${titulo}</h3><p>${desc}</p></div></div>
     <div class="card"><h3>Tus cuatro dimensiones</h3><canvas id="rd" width="300" height="230"></canvas>
       ${DIMS.map((d,j)=>{const [nv,cl]=nivel(sc[j]);return `<div class="dimrow"><div class="t"><span>${d.n}</span><span>${sc[j]}/15 <span class="chip ${d.good?'':cl}">${nv}</span></span></div><div class="tr"><i style="width:${(sc[j]-3)/12*100}%;background:${d.c}"></i></div></div>`;}).join('')}
@@ -388,7 +508,7 @@ panel(){
 },
 colilla(){
   $view.innerHTML=hdr('RAIO','Mi código y PIN','Guarda estos datos: los necesitarás para la declaración académica.')+`
-  <div class="body"><div class="colilla"><span class="muted">Código de participante</span><div class="code">${esc(S.codigo)}</div><div class="pin">PIN · 123456</div>
+  <div class="body"><div class="colilla"><span class="muted">Código de participante</span><div class="code">${esc(S.codigo)}</div><div class="pin">PIN · 1234</div>
     <svg viewBox="0 0 21 21" width="140" height="140" style="margin:16px auto 0;display:block" shape-rendering="crispEdges">${qr()}</svg></div>
     <div class="card"><h3>Retiro de datos</h3><p>Puedes pedir que se eliminen tus respuestas indicando solo tu código. No necesitas dar tu nombre.</p></div>
     <button class="btn ghost" id="rt">Solicitar retiro (demo)</button>
@@ -425,12 +545,12 @@ function calc(){const cr=S.asig.reduce((a,s)=>a+(+s.c||0),0);const pps=cr?S.asig
 function radar(cv,sc){
   const g=cv.getContext('2d'),W=cv.width,H=cv.height,cx=W/2,cy=H/2+4,r=82,n=4;
   const ang=k=>-Math.PI/2+k*2*Math.PI/n;
-  g.clearRect(0,0,W,H);g.lineWidth=1;g.strokeStyle='#d2dceb';g.font='600 11px Manrope,Segoe UI,sans-serif';g.fillStyle='#3e4c63';g.textAlign='center';
+  const cs=getComputedStyle(document.getElementById('screen'));g.clearRect(0,0,W,H);g.lineWidth=1;g.strokeStyle=cs.getPropertyValue('--line').trim();g.font='600 11px Manrope,Segoe UI,sans-serif';g.fillStyle=cs.getPropertyValue('--ink2').trim();g.textAlign='center';
   for(let l=1;l<=4;l++){g.beginPath();for(let k=0;k<=n;k++){const a=ang(k),rr=r*l/4;g[k?'lineTo':'moveTo'](cx+rr*Math.cos(a),cy+rr*Math.sin(a));}g.stroke();}
   const lab=['Académico','No académico','Dependencia','Distracción'];
   for(let k=0;k<n;k++){const a=ang(k);g.beginPath();g.moveTo(cx,cy);g.lineTo(cx+r*Math.cos(a),cy+r*Math.sin(a));g.stroke();g.fillText(lab[k],cx+(r+22)*Math.cos(a),cy+(r+16)*Math.sin(a)+4);}
   g.beginPath();sc.forEach((v,k)=>{const a=ang(k),rr=r*(v-3)/12;g[k?'lineTo':'moveTo'](cx+rr*Math.cos(a),cy+rr*Math.sin(a));});g.closePath();
-  g.fillStyle='rgba(15,178,201,.25)';g.fill();g.strokeStyle='#0fb2c9';g.lineWidth=2;g.stroke();
+  g.fillStyle='rgba(3,224,175,.22)';g.fill();g.strokeStyle=cs.getPropertyValue('--bar').trim();g.lineWidth=2;g.stroke();
   sc.forEach((v,k)=>{const a=ang(k),rr=r*(v-3)/12;g.beginPath();g.arc(cx+rr*Math.cos(a),cy+rr*Math.sin(a),3.5,0,7);g.fillStyle=DIMS[k].c;g.fill();});
 }
 function qr(){ // patrón decorativo tipo QR (no codifica datos reales)
