@@ -1,0 +1,25 @@
+# Archivos sensibles y respaldos locales
+.env
+*.env
+_respaldo_*/
+*.log
+*.sql
+*.bak
+
+# Flutter / Dart / Android
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+**/android/.gradle/
+**/android/local.properties
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

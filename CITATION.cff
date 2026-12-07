@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Si utilizas o auditas este software en contextos académicos, por favor cítalo usando los siguientes metadatos."
+title: "RAIO: Research on Academic Interaction and Outcomes"
+abstract: "Aplicación móvil (Flutter) y consola web (PHP/MySQL) desarrollada con la metodología Mobile-D para analizar la relación entre las dimensiones de uso de dispositivos móviles en clase y el rendimiento académico (PPS y TAA) en estudiantes universitarios de la Universidad Tecnológica de los Andes, Cusco, 2026."
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/mija450/RAIO-utea"
+authors:
+  - family-names: "Castro Muñoz"
+    given-names: "Vil Mijael"
+    orcid: "https://orcid.org/0009-0000-4225-4429"
+    affiliation: "Universidad Tecnológica de los Andes, Filial Cusco, Perú"
+keywords:
+  - "dispositivos móviles"
+  - "rendimiento académico"
+  - "educación superior"
+  - "Flutter"
+  - "Mobile-D"
+  - "UTEA"
