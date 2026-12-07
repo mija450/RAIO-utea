@@ -19,7 +19,6 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-MIT-334155?style=for-the-badge" alt="Licencia MIT" /></a>
   </p>
 
-  <img src="assets/raio-hero-banner.svg" alt="Indicadores metodológicos de RAIO" width="100%" />
 </div>
 
 <p align="center"><img src="assets/divider.svg" alt="Separador" width="100%" /></p>
@@ -60,17 +59,17 @@ Este repositorio respalda el proyecto de investigación de pregrado:
     <td width="33.3%" align="center">
       <img src="assets/celular_1.png" alt="Pantalla de inicio y acceso a RAIO" width="100%" />
       <br/>
-      <sub><strong>1. Acceso seudonimizado (RF1):</strong> ingreso con código asignado y PIN o credencial QR.</sub>
+      <sub><strong>1. Inicio de RAIO:</strong> pantalla de carga con el logo de la aplicación.</sub>
     </td>
     <td width="33.3%" align="center">
       <img src="assets/celular_2.png" alt="Cuestionario Likert de 12 ítems en RAIO" width="100%" />
       <br/>
-      <sub><strong>2. Cuestionario digital (RF4):</strong> 12 ítems en 4 dimensiones (escala Likert 1–5).</sub>
+      <sub><strong>2. Acceso seudonimizado (RF1):</strong> ingreso con el código de la colilla y PIN, o escaneando el QR.</sub>
     </td>
     <td width="33.3%" align="center">
       <img src="assets/celular_3.png" alt="Resultados por dimensión y ficha académica PPS/TAA" width="100%" />
       <br/>
-      <sub><strong>3. Resultados y notas (RF7–RF8):</strong> perfil por dimensión y cálculo de PPS y TAA.</sub>
+      <sub><strong>3. Pantalla de bienvenida:</strong> información del estudio y acceso del estudiante.</sub>
     </td>
   </tr>
 </table>
