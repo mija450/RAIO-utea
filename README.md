@@ -17,6 +17,8 @@
   </p>
 </div>
 
+<p align="center"><img src="assets/divider.svg" width="100%" alt="Separador animado RAIO" /></p>
+
 ## Sobre el proyecto de tesis
 
 **RAIO** es una aplicación móvil y web desarrollada en el marco de una tesis de pregrado de la **Escuela Profesional de Ingeniería de Sistemas e Informática** de la **Universidad Tecnológica de los Andes (Filial Cusco)** durante el semestre académico **2026-II**.
@@ -26,6 +28,8 @@ El propósito del estudio es analizar la relación entre los hábitos de uso del
 * **Enfoque y alcance:** Investigación cuantitativa, aplicada con base tecnológica y de diseño no experimental, transversal y correlacional (analiza asociaciones entre variables sin establecer causalidad ni restringir el uso del celular).
 * **Población y muestra:** Dirigida a estudiantes de pregrado mayores de 18 años matriculados en el semestre **2026-II** en la Filial Cusco (marco aproximado de 3 200 estudiantes y muestra probabilística de **344 participantes**).
 * **Aporte práctico:** Sustituye las encuestas en papel y la digitación manual mediante una plataforma integrada que recoge los datos de forma ordenada, calcula automáticamente los indicadores académicos y entrega a cada participante un perfil visual con recomendaciones orientativas de autorregulación digital.
+
+<p align="center"><img src="assets/divider-flujo.svg" width="100%" alt="Separador de flujo animado RAIO" /></p>
 
 ## Variables e instrumentos
 
@@ -55,6 +59,8 @@ Dado que no se accede directamente a los registros administrativos de la univers
 
 Para comprobar que la aplicación es apta para la recolección de datos, el proyecto evalúa su **adecuación funcional** mediante casos de prueba de caja negra y su **usabilidad** mediante la Escala de Usabilidad del Sistema (**SUS**) aplicada en una prueba piloto de 30 estudiantes.
 
+<p align="center"><img src="assets/divider-segmentos.svg" width="100%" alt="Separador segmentado animado RAIO" /></p>
+
 ## Cómo participar
 
 La participación toma entre **15 y 25 minutos** en total y se realiza en dos etapas encadenadas:
@@ -67,6 +73,8 @@ La participación toma entre **15 y 25 minutos** en total y se realiza en dos et
 6. **Resultados y recomendaciones:** Al finalizar, visualizas el resumen de tus respuestas junto con sugerencias prácticas para gestionar tu atención en clase.
 
 > Si utilizas iPhone o no dispones de espacio en tu teléfono, puedes completar ambas etapas desde cualquier navegador mediante la **versión web** de RAIO con las mismas credenciales.
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="Separador animado RAIO" /></p>
 
 ## Demo en navegador
 
@@ -89,6 +97,8 @@ Puedes explorar la interfaz y el flujo completo de RAIO directamente desde tu na
   </tr>
 </table>
 
+<p align="center"><img src="assets/divider-flujo.svg" width="100%" alt="Separador de flujo animado RAIO" /></p>
+
 ## Privacidad y ética
 
 El manejo de la información se rige por principios éticos de investigación y por la **Ley N.° 29733 (Ley de Protección de Datos Personales)**:
@@ -110,6 +120,8 @@ El manejo de la información se rige por principios éticos de investigación y 
   No. No realiza diagnósticos clínicos ni garantiza mejores notas; solo analiza asociaciones estadísticas y muestra un resumen orientativo de tus hábitos en clase.</p>
 </details>
 
+<p align="center"><img src="assets/divider-segmentos.svg" width="100%" alt="Separador segmentado animado RAIO" /></p>
+
 ## Tecnología
 
 <p align="center">
@@ -129,7 +141,7 @@ RAIO está desarrollada bajo la metodología ágil **Mobile-D** como una arquite
   </p>
 </details>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="Separador animado RAIO" /></p>
 
 <div align="center">
   <img src="assets/raio-app-logo.png" alt="Logo de RAIO" width="76" />
