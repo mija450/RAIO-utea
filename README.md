@@ -6,10 +6,14 @@
   <p><strong>Research on Academic Interaction and Outcomes</strong></p>
   <h3>Conoce tus hábitos digitales. Descubre nuevas formas de aprovechar tu celular.</h3>
   <p>Una propuesta que conecta tecnología, educación e investigación universitaria.</p>
+  <a href="https://mija450.github.io/RAIO-utea/"><img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1100&amp;color=0891B2&amp;center=true&amp;vCenter=true&amp;width=650&amp;repeat=false&amp;lines=Conoce+tus+h%C3%A1bitos+digitales;Explora+tus+resultados;Tecnolog%C3%ADa+al+servicio+de+la+educaci%C3%B3n" alt="RAIO: Conoce tus hábitos digitales. Explora tus resultados." width="100%" /></a>
+  <br/><br/>
   <p>
     <a href="https://mija450.github.io/RAIO-utea/"><img src="https://img.shields.io/badge/Explorar%20RAIO-Demo%20interactiva-087D82?style=for-the-badge" alt="Abrir demostración interactiva" /></a>
+    <a href="#conoce-la-aplicación"><img src="https://img.shields.io/badge/Conocer-la%20aplicación-215780?style=for-the-badge" alt="Ver capturas de RAIO" /></a>
+    <a href="#tecnología-y-desarrollo"><img src="https://img.shields.io/badge/Proyecto-documentación-334155?style=for-the-badge" alt="Ver documentación" /></a>
   </p>
-  <p><a href="#qué-es-raio">Acerca de RAIO</a> · <a href="#cómo-funciona">Cómo funciona</a> · <a href="#privacidad-y-confianza">Privacidad</a> · <a href="#preguntas-frecuentes">Preguntas frecuentes</a></p>
+  <p><a href="#qué-es-raio">Acerca de RAIO</a> · <a href="#explora-la-demo-interactiva">Demo</a> · <a href="#cómo-funciona">Cómo funciona</a> · <a href="#privacidad-y-confianza">Privacidad</a> · <a href="#preguntas-frecuentes">Preguntas frecuentes</a></p>
 </div>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
@@ -25,6 +29,17 @@ RAIO nace como una propuesta tecnológica para comprender esta realidad. Mediant
 > **La tecnología no solo nos ayuda a resolver problemas; también nos permite comprender mejor nuestra realidad.**
 
 ## Mucho más que una encuesta digital
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>01 · Conoce</strong><p>Identifica cómo utilizas el celular en tu día a día.</p></td>
+    <td width="50%" valign="top"><strong>02 · Explora</strong><p>Consulta información visual sobre tus hábitos de uso.</p></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>03 · Reflexiona</strong><p>Encuentra recomendaciones para gestionar mejor tu tiempo.</p></td>
+    <td width="50%" valign="top"><strong>04 · Contribuye</strong><p>Participa voluntariamente en una investigación universitaria.</p></td>
+  </tr>
+</table>
 
 RAIO busca ir más allá de trasladar un cuestionario en papel a una pantalla. Su aporte consiste en integrar la participación, la organización de la información y la presentación de resultados dentro de una misma solución.
 
@@ -69,7 +84,8 @@ El valor de RAIO está en conectar las necesidades de la investigación con una 
 
 <div align="center">
   <a href="https://mija450.github.io/RAIO-utea/"><img src="https://img.shields.io/badge/ABRIR%20DEMO%20DE%20RAIO-087D82?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo de RAIO" /></a>
-  <p><sub>Demostración web · Experiencia ilustrativa</sub></p>
+  <br/><br/>
+  <p><sub>Abre la demostración desde tu navegador. No es un acceso de participación ni una descarga del APK.</sub></p>
 </div>
 
 **Importante:** la demo es un entorno de demostración con datos ficticios. No registra una participación real en la investigación ni sustituye el aplicativo oficial. Si recibiste una boleta de participación, utiliza las credenciales y el acceso oficial que te proporcionaron.
@@ -98,8 +114,6 @@ La propuesta puede contribuir a comprender el papel de los dispositivos móviles
 ### Para los expertos e investigadores
 
 RAIO vincula el desarrollo de software con la investigación científica. La integración de instrumentos, el procesamiento de indicadores y la exportación de datos facilitan la organización del estudio, manteniendo la distinción entre los resultados de investigación y la evaluación del funcionamiento de la aplicación.
-
-
 
 ## Investigación y educación
 
@@ -192,6 +206,16 @@ RAIO integra una aplicación móvil, servicios de recepción de información y u
   </div>
   <p>La aplicación comunica las respuestas con los servicios del sistema, que permiten su almacenamiento y posterior gestión en el panel autorizado. El procesamiento de datos contempla exportaciones compatibles con Excel y SPSS.</p>
   <div align="center"><img src="docs/diagramas/raio_er.png" alt="Diagrama del modelo de datos de RAIO" width="90%" /></div>
+</details>
+
+<details>
+  <summary><strong>Consultar documentación y manuales del proyecto</strong></summary>
+
+  - [Manual de usuario estudiante](docs/04_manual_usuario_estudiante.md)
+  - [Arquitectura y metodología Mobile-D](docs/ARQUITECTURA_MOBILE_D.md)
+  - [Permisos y privacidad](docs/PERMISOS_Y_PRIVACIDAD.md)
+  - [Documentación técnica](docs/05_documentacion_tecnica.md)
+
 </details>
 
 ## Proyección
