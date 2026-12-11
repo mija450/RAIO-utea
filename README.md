@@ -1,176 +1,279 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Banner oficial RAIO - Research on Academic Interaction and Outcomes" width="100%" />
-
+  <img src="assets/banner.png" alt="Banner de RAIO — Research on Academic Interaction and Outcomes" width="100%" />
   <br/><br/>
-
+  <img src="assets/raio-app-logo.png" alt="Logotipo de RAIO" height="78" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/utea-logo.png" alt="Universidad Tecnológica de los Andes" height="78" />
+  <h1>RAIO</h1>
+  <p><strong>Research on Academic Interaction and Outcomes</strong></p>
+  <p><strong>Innovación tecnológica al servicio de la educación.</strong></p>
+  <p>Conoce tus hábitos digitales. Reflexiona sobre el uso de tu celular.</p>
+  <p>Proyecto de investigación universitaria · UTEA · Cusco, Perú · 2026</p>
   <p>
-    <img src="assets/raio-app-logo.png" alt="Logo oficial RAIO" height="78" />
-    &nbsp;&nbsp;&nbsp;&nbsp;
-    <img src="assets/utea-logo.png" alt="Escudo de la Universidad Tecnológica de los Andes" height="78" />
+    <a href="https://mija450.github.io/RAIO-utea/"><strong>Explorar la demostración</strong></a> ·
+    <a href="#proyecto-de-investigación">Conocer la investigación</a> ·
+    <a href="#privacidad-y-participación">Privacidad</a>
   </p>
-
-  <h1>RAIO — Research on Academic Interaction and Outcomes</h1>
-  <p><strong>Aplicación móvil (Flutter) y consola web (PHP/MySQL) para analizar el uso de dispositivos móviles y el rendimiento académico en universitarios — UTEA, Cusco, 2026</strong></p>
-
   <p>
-    <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-Android_%26_Web-06B6D4?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /></a>
-    <a href="docs/ARQUITECTURA_MOBILE_D.md"><img src="https://img.shields.io/badge/Backend-PHP_REST_%2B_MySQL-10B981?style=for-the-badge&logo=mysql&logoColor=white" alt="PHP y MySQL" /></a>
-    <a href="docs/VALIDACION_INSTRUMENTOS.md"><img src="https://img.shields.io/badge/V_de_Aiken-0.981_(Aplicable)-059669?style=for-the-badge" alt="V de Aiken 0.981" /></a>
-    <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-MIT-334155?style=for-the-badge" alt="Licencia MIT" /></a>
+    <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Desarrollado_con-Flutter-06B6D4?style=flat-square&logo=flutter&logoColor=white" alt="Desarrollado con Flutter" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-MIT-334155?style=flat-square" alt="Licencia MIT" /></a>
   </p>
-
 </div>
 
-<p align="center"><img src="assets/divider.svg" alt="Separador" width="100%" /></p>
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
-## Descripción del proyecto
+## ¿Qué es RAIO?
 
-**RAIO** (*Research on Academic Interaction and Outcomes*) es una herramienta de recolección de datos desarrollada con la metodología ágil **Mobile-D**. Permite analizar de forma seudonimizada y ética la relación entre el uso del teléfono inteligente durante las sesiones de clase y el rendimiento académico en estudiantes universitarios.
+**RAIO** es una aplicación móvil de investigación académica que busca conocer cómo los estudiantes universitarios utilizan sus teléfonos celulares y analizar la relación de ese uso con su rendimiento académico. Integra la participación mediante un cuestionario digital, información complementaria del dispositivo y recomendaciones personalizadas que invitan a reflexionar sobre los hábitos de uso del celular.
 
-Este repositorio respalda el proyecto de investigación de pregrado:
+Los dispositivos móviles son parte de nuestra vida cotidiana y de nuestra formación profesional. Nos permiten aprender, comunicarnos, acceder a materiales académicos y realizar diversas actividades. Al mismo tiempo, su uso puede generar distracciones dependiendo del contexto y la forma en que los utilizamos.
 
-> **«Aplicación móvil para analizar uso de dispositivos móviles y rendimiento académico en universitarios, Universidad Tecnológica de los Andes, Cusco, 2026»**
+RAIO nace de esa realidad y de una pregunta: **¿cómo podemos aprovechar la tecnología para comprender mejor nuestros propios hábitos digitales?**
 
-* **Autor:** Br. Vil Mijael Castro Muñoz ([ORCID: 0009-0000-4225-4429](https://orcid.org/0009-0000-4225-4429))
-* **Asesora:** Dra. Jaqueline Huaman Vargas ([ORCID: 0000-0003-4691-9496](https://orcid.org/0000-0003-4691-9496))
-* **Institución:** Universidad Tecnológica de los Andes (UTEA) — Facultad de Ingeniería, Escuela Profesional de Ingeniería de Sistemas e Informática, Filial Cusco, Perú (2026).
-* **Línea de investigación:** Informática, sociedad y gestión del conocimiento.
+## Una propuesta innovadora desde la Ingeniería de Sistemas
 
-<p align="center"><img src="assets/divider.svg" alt="Separador" width="100%" /></p>
+La formación en Ingeniería de Sistemas e Informática no consiste únicamente en desarrollar software, sino también en identificar necesidades y proponer soluciones que aporten valor a la sociedad.
 
-## Diseño del estudio en síntesis
+Con RAIO, la idea es ir más allá de trasladar una encuesta en papel a una pantalla. Su aporte consiste en integrar, dentro de una misma experiencia, actividades que habitualmente se realizan por separado:
 
-| Elemento | Detalle |
+| | Aporte de RAIO |
 | :--- | :--- |
-| **Población y muestra** | Estudiantes de la UTEA, Filial Cusco, semestre 2026-II (n = 344). Prueba piloto con n = 30. |
-| **Variable 1: uso de dispositivos móviles** | Cuestionario de **12 ítems** en **4 dimensiones de 3 ítems** (uso académico en aula, uso no académico, dependencia del dispositivo, distracción y atención). Escala tipo Likert de 5 opciones: Nunca, Casi nunca, A veces, Casi siempre, Siempre. Se reporta un puntaje por dimensión. |
-| **Variable 2: rendimiento académico** | Notas finales declaradas voluntariamente por el estudiante, con las que se calculan el PPS y la TAA. |
-| **Etapas** | **Etapa 1:** cuestionario de uso del teléfono. **Etapa 2:** declaración de asignaturas, créditos y notas al cierre del semestre. Ambas se vinculan con el mismo código seudonimizado. |
-| **Modalidades de respuesta** | Aplicación Android y versión web responsiva. |
+| **Participación digital** | Facilita el acceso a los instrumentos de investigación mediante credenciales individuales. |
+| **Autoconocimiento** | Presenta información sobre los hábitos de uso del celular de manera comprensible. |
+| **Información complementaria** | Permite consultar, con autorización, el historial de uso disponible en Android. |
+| **Orientación personal** | Ofrece recomendaciones para reflexionar sobre los hábitos digitales. |
+| **Investigación científica** | Organiza las respuestas y facilita el procesamiento y la exportación de los datos. |
 
-<p align="center"><img src="assets/divider.svg" alt="Separador" width="100%" /></p>
+El valor de esta propuesta está en conectar la experiencia del participante con las necesidades de la investigación, reduciendo la digitación manual y acercando la tecnología al ámbito educativo.
 
-## Interfaz de la aplicación móvil (Flutter)
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
-### Capturas reales de la aplicación en dispositivo Android
+## RAIO desde diferentes perspectivas
 
-<table>
-  <tr>
-    <td width="33.3%" align="center">
-      <img src="assets/celular_1.png" alt="Pantalla de inicio y acceso a RAIO" width="100%" />
-      <br/>
-      <sub><strong>1. Inicio de RAIO:</strong> pantalla de carga con el logo de la aplicación.</sub>
-    </td>
-    <td width="33.3%" align="center">
-      <img src="assets/celular_2.png" alt="Cuestionario Likert de 12 ítems en RAIO" width="100%" />
-      <br/>
-      <sub><strong>2. Acceso seudonimizado (RF1):</strong> ingreso con el código de la colilla y PIN, o escaneando el QR.</sub>
-    </td>
-    <td width="33.3%" align="center">
-      <img src="assets/celular_3.png" alt="Resultados por dimensión y ficha académica PPS/TAA" width="100%" />
-      <br/>
-      <sub><strong>3. Pantalla de bienvenida:</strong> información del estudio y acceso del estudiante.</sub>
-    </td>
-  </tr>
-</table>
+### Para los estudiantes
 
-<p align="center"><img src="assets/divider.svg" alt="Separador" width="100%" /></p>
+Una oportunidad para conocer mejor cómo utilizan su celular, cuánto tiempo le dedican y qué aplicaciones emplean con mayor frecuencia, cuando esa información está disponible. La aplicación invita a identificar hábitos y reflexionar sobre ellos mediante recomendaciones orientativas, sin emitir diagnósticos ni calificar al participante.
 
-## Arquitectura del sistema y modelo de datos
+### Para los docentes
+
+Una propuesta que puede contribuir a comprender el papel de los dispositivos móviles en la formación universitaria y fomentar la reflexión sobre su uso responsable. Los resultados de investigación, una vez obtenidos y analizados, podrían servir como insumo para futuras iniciativas educativas. RAIO no es una herramienta de vigilancia estudiantil.
+
+### Para los expertos e investigadores
+
+Un proyecto que vincula el desarrollo de software con un proceso de investigación científica. Su interés radica en la coherencia entre los instrumentos, la recolección digital, el tratamiento de los datos y el análisis estadístico. La validación de contenido del cuestionario y la evaluación del software constituyen procesos distintos.
+
+### Para la comunidad universitaria
+
+Una muestra de cómo la Ingeniería de Sistemas puede responder a situaciones cercanas a nuestra realidad y contribuir al desarrollo de herramientas orientadas a la educación, la investigación y el uso consciente de la tecnología.
+
+## Conoce la experiencia RAIO
 
 <div align="center">
-  <img src="assets/raio-arquitectura.svg" alt="Arquitectura cliente-servidor de RAIO" width="100%" />
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <img src="assets/celular_1.png" alt="Pantalla de inicio de RAIO" width="100%" />
+      <br/><sub><strong>Inicio</strong><br/>Identidad visual de la aplicación.</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="assets/celular_2.png" alt="Pantalla de acceso de RAIO" width="100%" />
+      <br/><sub><strong>Acceso</strong><br/>Ingreso mediante credenciales.</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="assets/celular_3.png" alt="Pantalla de bienvenida de RAIO" width="100%" />
+      <br/><sub><strong>Bienvenida</strong><br/>Presentación del estudio.</sub>
+    </td>
+  </tr>
+</table>
+<p><sub>Capturas de la aplicación compartidas en el repositorio.</sub></p>
 </div>
 
-Flujo general: la aplicación (Android o web) envía las respuestas por HTTPS a una API REST en PHP, que las guarda en MySQL con el código seudonimizado del participante. La consola web de administración lee esa misma base de datos.
+### ¿Cómo funciona?
 
-### Cálculo del rendimiento académico (Instrumento 2)
+1. **Accede:** utiliza el código y PIN de tu boleta de participación o escanea su QR individual.
+2. **Conoce el estudio:** lee el consentimiento informado y decide voluntariamente si deseas participar.
+3. **Responde:** completa el cuestionario sobre tus hábitos de uso del celular y los apartados correspondientes a tu modalidad de participación.
+4. **Autoriza solo si deseas:** el acceso al historial de uso de Android es opcional. Puedes continuar sin otorgarlo.
+5. **Envía tus respuestas:** comprueba que la aplicación confirme su recepción.
+6. **Explora tus resultados:** consulta tu perfil descriptivo, recomendaciones y constancia de participación, cuando corresponda.
 
-A partir de las calificaciones finales declaradas voluntariamente por cada estudiante (escala vigesimal entera de $0$ a $20$, nota aprobatoria $\ge 11$, sin acceso directo al sistema académico institucional):
+La consulta del historial disponible de Android es retrospectiva. No requiere mantener instalada la aplicación durante siete días ni realizar un seguimiento permanente. En el estudio principal, la declaración de las notas finales se completa cuando estas se encuentran disponibles, conforme al protocolo de investigación.
 
-* **Promedio Ponderado Semestral (PPS):** $\text{PPS} = \frac{\sum (N_i \times C_i)}{\sum C_i}$ ($0.00$ a $20.00$)
-* **Tasa de Asignaturas Aprobadas (TAA):** $\text{TAA} = \left(\frac{A}{K}\right) \times 100$ ($0.00\%$ a $100.00\%$)
+## Explora la demostración
 
-<details>
-  <summary><strong>Ver diagrama entidad-relación (base de datos MySQL seudonimizada)</strong></summary>
-  <br/>
-  <div align="center">
-    <img src="docs/diagramas/raio_er.png" alt="Diagrama entidad-relación de RAIO" width="90%" />
-  </div>
-</details>
+<div align="center">
+  <p>Conoce la propuesta de RAIO desde tu navegador.</p>
+  <a href="https://mija450.github.io/RAIO-utea/"><strong>ABRIR DEMOSTRACIÓN INTERACTIVA DE RAIO</strong></a>
+</div>
 
-<p align="center"><img src="assets/divider.svg" alt="Separador" width="100%" /></p>
+La demostración pública permite conocer la experiencia del proyecto mediante datos ficticios. **No constituye una participación real ni debe utilizarse para recolectar respuestas de la investigación.** Para participar, utiliza exclusivamente el acceso oficial y las credenciales entregadas por el investigador.
 
-## Contexto institucional (UTEA Cusco)
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
+
+## Proyecto de investigación
+
+> **«Aplicación móvil para analizar uso de dispositivos móviles y rendimiento académico en universitarios, Universidad Tecnológica de los Andes, Cusco, 2026».**
+
+RAIO forma parte de un proyecto de investigación de pregrado de la Escuela Profesional de Ingeniería de Sistemas e Informática. Su propósito es analizar la relación entre el uso de dispositivos móviles y el rendimiento académico en estudiantes universitarios mediante instrumentos de investigación y una solución tecnológica desarrollada para dicho contexto.
 
 <table>
   <tr>
-    <td width="60%" align="center">
-      <img src="assets/universidad.png" alt="Campus de la Universidad Tecnológica de los Andes, Filial Cusco" width="100%" />
-      <br/>
-      <sub><strong>Sede de estudio:</strong> Universidad Tecnológica de los Andes (UTEA), Filial Cusco — semestre 2026-II ($n = 344$ estudiantes).</sub>
+    <td width="55%" align="center">
+      <img src="assets/universidad.png" alt="Universidad Tecnológica de los Andes, Filial Cusco" width="100%" />
+      <br/><sub>Contexto institucional: UTEA, Filial Cusco.</sub>
     </td>
-    <td width="40%" align="center">
-      <img src="assets/qr.png" alt="Código QR de acceso rápido a RAIO" width="70%" />
-      <br/>
-      <sub><strong>Acceso QR (RF1):</strong> credencial rápida para participantes.</sub>
+    <td width="45%">
+      <strong>Universidad Tecnológica de los Andes</strong><br/><br/>
+      Facultad de Ingeniería<br/>
+      Escuela Profesional de Ingeniería de Sistemas e Informática<br/><br/>
+      Filial Cusco · Perú · 2026<br/><br/>
+      Línea de investigación: Informática, sociedad y gestión del conocimiento.
     </td>
   </tr>
 </table>
 
-<p align="center"><img src="assets/divider.svg" alt="Separador" width="100%" /></p>
+### ¿Qué aspectos se investigan?
 
-## Validez y confiabilidad de los instrumentos
-
-El instrumento de medición de la Variable 1 (*Uso de dispositivos móviles*, 12 ítems) fue sometido a **validación de contenido por juicio de tres expertos** mediante el coeficiente **V de Aiken** (Anexo 4 del proyecto de investigación), con un **índice global de $V = 0.981$** y dictamen **Aplicable**:
-
-| Juez experto | Grado académico / filiación | Fecha de dictamen | Dictamen |
-| :--- | :--- | :---: | :---: |
-| **Dr. Ulises Sandro Quispe Gutierrez** | Doctor en Ciencias · Docente Principal, Universidad Nacional Micaela Bastidas de Apurímac | 21/11/2026 | Aplicable |
-| **Mg. Javier Moreano Córdova** | Maestro en Docencia Universitaria · Docente EP Ingeniería de Sistemas, Universidad Andina del Cusco | 23/11/2026 | Aplicable |
-| **Mg. Tula Anaya Bellido** | Maestro · Docente a tiempo completo, Universidad Tecnológica de los Andes | 02/12/2026 | Aplicable |
-
-* **Consistencia interna y usabilidad (prueba piloto, $n = 30$):** evaluación por dimensión mediante **alfa de Cronbach** ($\alpha \ge 0.70$), **Escala de Usabilidad del Sistema (SUS)** validada al español (criterio $\ge 68$ puntos) y pruebas funcionales de caja negra bajo **ISO/IEC 25010:2023**.
-* **Análisis estadístico (muestra definitiva, $n = 344$):** contraste bilateral mediante **rho de Spearman** ($\alpha = 0.05$) con ajuste de **Holm-Bonferroni** y correlación parcial en **IBM SPSS Statistics v. 26**.
-
-<p align="center"><img src="assets/divider.svg" alt="Separador" width="100%" /></p>
-
-## Ética, privacidad y permisos del sistema
-
-RAIO cumple con la **Ley N.° 29733** (*Ley de Protección de Datos Personales del Perú*) y su Reglamento (**D.S. N.° 016-2024-JUS**):
-
-* **Seudonimización estricta:** no se almacenan nombres, apellidos, DNI ni correos en la base de datos del aplicativo. La tabla de correspondencia se custodia cifrada (`AES-256`) fuera del servidor y se destruye al aprobarse el informe final.
-* **Permisos mínimos y opcionales en Android:**
-  * `INTERNET`: comunicación cifrada por **HTTPS** con la API REST.
-  * `CAMERA` *(opcional)*: lectura rápida del código QR de acceso.
-  * `PACKAGE_USAGE_STATS` *(estrictamente opcional)*: solo si el estudiante lo autoriza explícitamente, registra métricas agregadas de los últimos 7 días (promedio diario de pantalla, uso nocturno 22:00–06:00, desbloqueos y las 15 aplicaciones más usadas) **sin acceder jamás a mensajes, fotos, contactos ni ubicación**.
-
-<p align="center"><img src="assets/divider.svg" alt="Separador" width="100%" /></p>
-
-## Documentación del repositorio
-
-| Documento | Contenido |
+| Dimensión | Enfoque |
 | :--- | :--- |
-| [docs/01_informe_auditoria.md](docs/01_informe_auditoria.md) | Informe de auditoría |
-| [docs/02_manual_instalacion.md](docs/02_manual_instalacion.md) | Manual de instalación |
-| [docs/03_manual_administracion.md](docs/03_manual_administracion.md) | Manual de administración |
-| [docs/04_manual_usuario_estudiante.md](docs/04_manual_usuario_estudiante.md) | Manual del usuario estudiante |
-| [docs/05_documentacion_tecnica.md](docs/05_documentacion_tecnica.md) | Documentación técnica |
-| [docs/06_api_rest.md](docs/06_api_rest.md) | API REST |
-| [docs/07_trazabilidad_y_pruebas.md](docs/07_trazabilidad_y_pruebas.md) | Trazabilidad y pruebas |
-| [docs/ARQUITECTURA_MOBILE_D.md](docs/ARQUITECTURA_MOBILE_D.md) | Arquitectura y metodología Mobile-D |
-| [docs/VALIDACION_INSTRUMENTOS.md](docs/VALIDACION_INSTRUMENTOS.md) | Validación de instrumentos |
-| [docs/PERMISOS_Y_PRIVACIDAD.md](docs/PERMISOS_Y_PRIVACIDAD.md) | Permisos y privacidad |
+| **Uso académico-técnico** | Uso del dispositivo en actividades relacionadas con la formación académica. |
+| **Uso no académico** | Uso del dispositivo con fines distintos a las actividades académicas. |
+| **Dependencia tecnológica** | Conductas relacionadas con la necesidad de utilizar el dispositivo. |
+| **Distracción académica** | Interrupciones o dificultades de atención asociadas al uso del celular en el contexto académico. |
 
-<p align="center"><img src="assets/divider.svg" alt="Separador" width="100%" /></p>
+Cada dimensión se evalúa de manera independiente. El rendimiento académico se estudia mediante el Promedio Ponderado Semestral (PPS) y la Tasa de Asignaturas Aprobadas (TAA), calculados a partir de las notas finales declaradas voluntariamente en el estudio principal.
 
-## Alcance actual y trabajo futuro
+El diseño es transversal y busca identificar asociaciones, no demostrar que el uso del celular cause cambios en las calificaciones.
 
-* **Alcance actual:** la aplicación se aplica en el semestre 2026-II a estudiantes de la UTEA, Filial Cusco, mediante instalación Android y versión web responsiva.
-* **Trabajo futuro:** se considera publicar la aplicación en Google Play y App Store, y extenderla a otras escuelas profesionales o universidades, si se cuenta con el respaldo institucional necesario.
+## Respaldo académico y metodológico
 
-<p align="center"><img src="assets/divider.svg" alt="Separador" width="100%" /></p>
+El cuestionario de uso de dispositivos móviles fue sometido a un proceso de validación de contenido mediante juicio de tres expertos. Según el consolidado de validación referido en la documentación del proyecto, se obtuvo un **coeficiente global V de Aiken de 0.981**, con dictamen **Aplicable**.
 
-## Cómo citar este software
+| Juez experto | Formación o filiación consignada en el proyecto | Dictamen |
+| :--- | :--- | :---: |
+| **Dr. Ulises Sandro Quispe Gutierrez** | Doctor en Ciencias · Universidad Nacional Micaela Bastidas de Apurímac | Aplicable |
+| **Mg. Javier Moreano Córdova** | Maestro en Docencia Universitaria · Universidad Andina del Cusco | Aplicable |
+| **Mg. Tula Anaya Bellido** | Maestro · Universidad Tecnológica de los Andes | Aplicable |
 
-> Castro Muñoz, V. M. (2026). *RAIO: Aplicación móvil y consola web para analizar uso de dispositivos móviles y rendimiento académico en universitarios* [Software]. Universidad Tecnológica de los Andes, Cusco, Perú. https://github.com/mija450/RAIO-utea
+El juicio de expertos corresponde a la evaluación del instrumento. No representa una certificación de todas las funcionalidades de RAIO ni constituye un resultado de la investigación sobre rendimiento académico.
+
+La metodología contempla una prueba piloto de **30 participantes** para evaluar la consistencia interna del cuestionario, la usabilidad y el funcionamiento de la aplicación. El estudio principal tiene una meta de **344 participantes con registros válidos**, de acuerdo con el diseño muestral del proyecto. Estas cifras corresponden a la planificación, no al número de encuestas efectivamente obtenidas.
+
+<details>
+  <summary><strong>Consultar detalles metodológicos y estadísticos</strong></summary>
+
+- **Instrumento de uso de dispositivos móviles:** 12 ítems, cuatro dimensiones de tres ítems, escala Likert de cinco opciones (Nunca, Casi nunca, A veces, Casi siempre y Siempre). Puntaje de 3 a 15 por dimensión, sin puntaje global.
+- **Prueba piloto:** alfa de Cronbach por dimensión, escala SUS de 10 ítems, tiempo de llenado y pruebas funcionales, según los criterios del proyecto. Se consideran un alfa de referencia de 0.70, un SUS promedio de 68 puntos y un tiempo medio de hasta 15 minutos.
+- **Rendimiento académico:** declaración voluntaria de asignaturas cursadas, créditos y notas finales del semestre 2026-II. No se solicitan credenciales del portal académico institucional.
+- **Estudio principal:** correlaciones de Spearman entre las cuatro dimensiones y los dos indicadores de rendimiento, significancia bilateral, ajuste de Holm y análisis parcial sobre rangos, conforme al protocolo.
+- **Procesamiento:** exportaciones para Excel e IBM SPSS Statistics 26.
+- **Historial Android:** datos complementarios y descriptivos, no sustituyen los instrumentos ni intervienen como sustituto de las variables principales.
+
+**Cálculo del PPS**
+
+$\text{PPS} = \frac{\sum (N_i \times C_i)}{\sum C_i}$
+
+**Cálculo de la TAA**
+
+$\text{TAA} = \frac{A}{K} \times 100$
+
+Donde $N_i$ es la nota final, $C_i$ los créditos, $A$ las asignaturas aprobadas y $K$ las asignaturas consideradas conforme a los criterios del instrumento. La escala de notas es de 0 a 20, con nota aprobatoria de 11.
+
+[Consultar documentación de validación](docs/VALIDACION_INSTRUMENTOS.md).
+
+</details>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
+
+## Privacidad y participación
+
+La participación en RAIO es voluntaria. El proyecto contempla el tratamiento confidencial y seudonimizado de las respuestas, utilizando códigos de participación en lugar de nombres o documentos de identidad en la matriz de investigación.
+
+- El permiso de acceso al historial de uso de aplicaciones de Android es opcional.
+- RAIO no está diseñado para acceder al contenido de mensajes, fotografías, contactos, contraseñas ni ubicación.
+- Cuando existe autorización e historial disponible, puede consultar métricas complementarias de los últimos siete días: tiempo de uso, uso nocturno, desbloqueos y las aplicaciones más utilizadas, dentro de las limitaciones del dispositivo.
+- Las recomendaciones personales tienen carácter orientativo, no constituyen diagnósticos ni evaluaciones académicas oficiales.
+- El acceso a los registros de investigación está reservado al personal autorizado, conforme al consentimiento y al protocolo aplicables.
+
+El proyecto se orienta por los principios de protección de datos personales y la normativa peruana aplicable. Consulta la información del consentimiento antes de decidir participar.
+
+[Más información sobre permisos y privacidad](docs/PERMISOS_Y_PRIVACIDAD.md).
+
+## Tecnología detrás de RAIO
+
+La solución integra una aplicación móvil, servicios de recepción de información y un panel de administración que permite organizar los registros de investigación. Su desarrollo sigue la metodología ágil **Mobile-D**, con énfasis en la construcción iterativa y la evaluación del software.
+
+<details>
+  <summary><strong>Ver arquitectura y tecnologías utilizadas</strong></summary>
+  <br/>
+  <div align="center">
+    <img src="assets/raio-arquitectura.svg" alt="Arquitectura del sistema RAIO" width="100%" />
+  </div>
+
+| Componente | Tecnología |
+| :--- | :--- |
+| Aplicación | Flutter y Dart |
+| Servicios | PHP y API REST |
+| Persistencia | MySQL |
+| Panel administrativo | Tecnologías web |
+| Metodología de desarrollo | Mobile-D |
+| Procesamiento estadístico | Excel e IBM SPSS Statistics 26 |
+
+El flujo previsto conecta el aplicativo con la API mediante HTTPS, registra las respuestas mediante códigos seudonimizados y facilita la consulta y exportación desde el panel autorizado.
+
+<div align="center">
+  <img src="docs/diagramas/raio_er.png" alt="Modelo entidad-relación del sistema" width="90%" />
+</div>
+
+[Arquitectura y metodología Mobile-D](docs/ARQUITECTURA_MOBILE_D.md).
+</details>
+
+<details>
+  <summary><strong>Consultar documentación y manuales</strong></summary>
+
+| Recurso | Descripción |
+| :--- | :--- |
+| [Manual del estudiante](docs/04_manual_usuario_estudiante.md) | Uso de la aplicación. |
+| [Manual de instalación](docs/02_manual_instalacion.md) | Configuración del entorno. |
+| [Manual de administración](docs/03_manual_administracion.md) | Gestión del sistema. |
+| [Documentación técnica](docs/05_documentacion_tecnica.md) | Componentes y funcionamiento. |
+| [API REST](docs/06_api_rest.md) | Servicios del sistema. |
+| [Trazabilidad y pruebas](docs/07_trazabilidad_y_pruebas.md) | Requisitos y evaluación del software. |
+| [Arquitectura y Mobile-D](docs/ARQUITECTURA_MOBILE_D.md) | Diseño y desarrollo. |
+| [Validación de instrumentos](docs/VALIDACION_INSTRUMENTOS.md) | Respaldo metodológico. |
+| [Permisos y privacidad](docs/PERMISOS_Y_PRIVACIDAD.md) | Tratamiento de información y permisos. |
+
+</details>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
+
+## Alcance y proyección
+
+RAIO se desarrolla en el contexto de la Universidad Tecnológica de los Andes, Filial Cusco, durante el semestre 2026-II. Su finalidad actual es apoyar el proyecto de investigación y facilitar la experiencia de participación de los estudiantes.
+
+A futuro, el proyecto podría adaptarse a otros contextos universitarios y líneas de investigación, ampliar sus modalidades de acceso o distribuirse mediante tiendas de aplicaciones, sujeto a las evaluaciones y autorizaciones correspondientes. Estas posibilidades no representan funcionalidades ya publicadas ni resultados científicos demostrados.
+
+## Autoría
+
+| | |
+| :--- | :--- |
+| **Autor y desarrollador** | Vil Mijael Castro Muñoz · [ORCID](https://orcid.org/0009-0000-4225-4429) |
+| **Asesora** | Dra. Jaqueline Huaman Vargas · [ORCID](https://orcid.org/0000-0003-4691-9496) |
+| **Institución** | Universidad Tecnológica de los Andes — Filial Cusco |
+| **Escuela profesional** | Ingeniería de Sistemas e Informática |
+
+## Cómo citar RAIO
+
+Castro Muñoz, V. M. (2026). *RAIO: Aplicación móvil y consola web para analizar uso de dispositivos móviles y rendimiento académico en universitarios* [Software]. Universidad Tecnológica de los Andes. https://github.com/mija450/RAIO-utea
+
+Consulta el archivo [LICENSE](LICENSE) para conocer las condiciones de licencia del repositorio. La licencia del software no implica autorización para acceder a datos de participantes ni reutilizar documentos confidenciales de la investigación.
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
+
+<div align="center">
+  <img src="assets/raio-app-logo.png" alt="RAIO" width="80" />
+  <h3>Investigar · Comprender · Innovar</h3>
+  <p>Una propuesta tecnológica que nace de nuestra realidad universitaria.</p>
+  <p><a href="https://mija450.github.io/RAIO-utea/">Explorar RAIO</a> · <a href="https://github.com/mija450/RAIO-utea">Repositorio del proyecto</a></p>
+  <p><sub>Ingeniería de Sistemas e Informática · UTEA · Cusco, Perú · 2026</sub></p>
+</div>
