@@ -1,161 +1,166 @@
-<div align="center">
-  <img src="assets/raio-portada.gif" alt="RAIO: tecnología e investigación educativa — encabezado animado" width="100%" />
-  <h1>RAIO</h1>
-  <p><strong>Research on Academic Interaction and Outcomes</strong></p>
-  <p><strong>Conoce tus hábitos digitales. Comprende tu relación con la tecnología.</strong></p>
-  <p>
-    <a href="https://mija450.github.io/RAIO-utea/"><img src="https://img.shields.io/badge/EXPLORAR-DEMO%20INTERACTIVA-0E8F9C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explorar demo interactiva" /></a>
-    <a href="https://github.com/mija450/RAIO-utea"><img src="https://img.shields.io/badge/PROYECTO-GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio de RAIO" /></a>
+## Tecnología y desarrollo
+
+<p><code>06 / DESARROLLO</code></p>
+
+**RAIO** integra una aplicación móvil nativa, servicios REST de recepción segura y un panel web administrativo para la gestión autorizada de los datos de investigación. Su construcción sigue la metodología ágil **Mobile-D**, priorizando la trazabilidad, la integridad de los registros y la facilidad de análisis estadístico.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>📱 Aplicación Móvil</h4>
+      <p><code>Flutter</code> · <code>Dart</code> · <code>Android SDK</code></p>
+      <ul>
+        <li>Cuestionario digital interactivo.</li>
+        <li>Consulta opcional del historial de uso de Android.</li>
+        <li>Visualización de resultados y recomendaciones.</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h4>⚙️ Servidor y API REST</h4>
+      <p><code>PHP</code> · <code>JSON</code> · <code>HTTPS</code></p>
+      <ul>
+        <li>Autenticación mediante código, PIN o QR.</li>
+        <li>Recepción, validación y control de duplicados.</li>
+        <li>Procesamiento seguro del flujo de respuestas.</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🗄️ Panel Web y Base de Datos</h4>
+      <p><code>MySQL</code> · <code>SPSS</code></p>
+      <ul>
+        <li>Gestión autorizada de registros del estudio.</li>
+        <li>Separación entre datos técnicos y de investigación.</li>
+        <li>Exportación estructurada para análisis en SPSS.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Metodología-Mobile--D-0E8F9C?style=for-the-badge" alt="Mobile-D" />
+  <img src="https://img.shields.io/badge/Exportación-SPSS-CC2927?style=for-the-badge" alt="SPSS" />
+</p>
+
+<details>
+  <summary><strong>Conocer la arquitectura de RAIO</strong></summary>
+  <br />
+  <p align="center">
+    <img src="assets/raio-arquitectura.svg" alt="Diagrama de arquitectura del ecosistema RAIO" width="100%" />
   </p>
-  <p><a href="#experiencia-móvil">Experiencia</a> · <a href="#demo-interactiva">Demo</a> · <a href="#aporte-de-raio">Innovación</a> · <a href="#privacidad">Privacidad</a> · <a href="#tecnología">Tecnología</a></p>
-  <p><code>EDUCACIÓN SUPERIOR</code> &nbsp; <code>HÁBITOS DIGITALES</code> &nbsp; <code>INVESTIGACIÓN</code></p>
-</div>
+  <table>
+    <thead>
+      <tr>
+        <th align="left">Capa del sistema</th>
+        <th align="left">Tecnología</th>
+        <th align="left">Función principal</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Cliente móvil</strong></td>
+        <td>Flutter / Dart</td>
+        <td>Captura de respuestas, lectura retrospectiva opcional de <code>UsageStats</code> en Android y respaldo local ante pérdida de conexión.</td>
+      </tr>
+      <tr>
+        <td><strong>Capa de servicios</strong></td>
+        <td>PHP (API REST)</td>
+        <td>Validación de credenciales de participación, sanitización de peticiones y enrutamiento hacia la base de datos.</td>
+      </tr>
+      <tr>
+        <td><strong>Persistencia</strong></td>
+        <td>MySQL</td>
+        <td>Almacenamiento relacional desacoplado para resguardar la confidencialidad de cada participante.</td>
+      </tr>
+      <tr>
+        <td><strong>Análisis y gestión</strong></td>
+        <td>Panel Web / SPSS</td>
+        <td>Monitoreo del avance de recolección y generación de matrices limpias para pruebas estadísticas.</td>
+      </tr>
+    </tbody>
+  </table>
+</details>
 
-<p align="center"><img src="assets/raio-espectro.gif" width="100%" alt="Línea multicolor animada" /></p>
+<details>
+  <summary><strong>Consultar documentación y manuales del proyecto</strong></summary>
+  <br />
+  <table>
+    <thead>
+      <tr>
+        <th align="left">Recurso</th>
+        <th align="left">Descripción</th>
+        <th align="left">Dirigido a</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Guía de participación</strong></td>
+        <td>Pasos para el ingreso con código/PIN, lectura del consentimiento informado y envío seguro de respuestas.</td>
+        <td>Estudiantes participantes</td>
+      </tr>
+      <tr>
+        <td><strong>Protocolo de privacidad y ética</strong></td>
+        <td>Alcance del permiso opcional de estadísticas de uso y garantías de anonimato y confidencialidad.</td>
+        <td>Comunidad universitaria</td>
+      </tr>
+      <tr>
+        <td><strong>Manual técnico y despliegue</strong></td>
+        <td>Estructura del proyecto en Flutter, endpoints de la API en PHP, esquema MySQL y exportación a SPSS.</td>
+        <td>Investigadores y evaluadores</td>
+      </tr>
+      <tr>
+        <td><strong>Demostración interactiva</strong></td>
+        <td>Entorno web de prueba con datos simulados para explorar la interfaz sin instalar el APK.</td>
+        <td>Público general</td>
+      </tr>
+    </tbody>
+  </table>
+</details>
 
-## 01 / Conoce RAIO
+---
 
-El teléfono móvil forma parte de nuestra vida académica y cotidiana. Lo utilizamos para aprender, comunicarnos, consultar información y entretenernos. Pero, ¿qué sabemos realmente sobre nuestros hábitos digitales?
+## Proyección
 
-**RAIO** es una aplicación móvil de investigación académica que busca comprender cómo utilizamos nuestros dispositivos móviles y analizar la relación de ese uso con el rendimiento académico en estudiantes universitarios.
-
-Su propuesta reúne un cuestionario digital, la consulta opcional del historial de uso de Android, resultados visuales y recomendaciones personalizadas en una misma experiencia.
+**RAIO** demuestra cómo la ingeniería de software puede fortalecer la investigación educativa y promover una reflexión informada sobre los hábitos digitales en la educación superior[cite: 1]. Su arquitectura modular permite servir como base metodológica y tecnológica para futuros estudios y adaptaciones en otros contextos universitarios, sujetos a las evaluaciones y autorizaciones institucionales correspondientes[cite: 1].
 
 <table>
-<tr>
-<td width="54%" valign="middle">
-<h3>Más que una encuesta digital</h3>
-<p>RAIO transforma la participación en una experiencia que permite conocer, explorar y reflexionar sobre el uso del celular. La tecnología facilita la recopilación y el procesamiento de información, sin sustituir el rigor de una investigación académica.</p>
-<p><strong>Investigar · Comprender · Innovar</strong></p>
-</td>
-<td width="46%" align="center"><img src="assets/raio-foto-uso.jpg" alt="Fotografía del proyecto: cuestionario RAIO en un teléfono" width="100%" /></td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>01 / INVESTIGACIÓN</h4>
+      <p>Facilita la recolección estructurada y verificable de datos para analizar la relación entre el uso del móvil y el rendimiento académico.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>02 / CONCIENCIA DIGITAL</h4>
+      <p>Fomenta el autoconocimiento estudiantil mediante métricas comprensibles y recomendaciones orientativas sobre hábitos tecnológicos.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>03 / ESCALABILIDAD</h4>
+      <p>Permite adaptar instrumentos, dimensiones y parámetros de evaluación a distintas carreras, ciclos o instituciones educativas.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>04 / INNOVACIÓN EDUCATIVA</h4>
+      <p>Integra desarrollo móvil multiplataforma y procesamiento automatizado para reducir errores de digitación y agilizar el análisis.</p>
+    </td>
+  </tr>
 </table>
 
-<p align="center"><img src="assets/raio-pulso.gif" width="100%" alt="Pulso digital animado" /></p>
-
-## Experiencia móvil
-
-Una mirada a la interfaz del proyecto, desde el inicio hasta las instrucciones de participación.
-
-<p align="center"><img src="assets/raio-galeria.gif" width="100%" alt="Presentación animada de cuatro pantallas originales de RAIO" /></p>
-
-<table>
-<tr>
-<td width="50%" align="center"><img src="assets/raio-inicio.png" alt="Pantalla de inicio RAIO" width="240" /><br/><strong>01 — Inicio</strong><br/><sub>Identidad visual de la aplicación</sub></td>
-<td width="50%" align="center"><img src="assets/raio-bienvenida.png" alt="Pantalla de bienvenida RAIO" width="240" /><br/><strong>02 — Bienvenida</strong><br/><sub>Conoce la propuesta</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="assets/raio-acceso.png" alt="Pantalla de acceso con credenciales ocultas" width="240" /><br/><strong>03 — Acceso</strong><br/><sub>Código, PIN o QR de participación</sub></td>
-<td align="center"><img src="assets/raio-guia.png" alt="Guía de participación RAIO" width="240" /><br/><strong>04 — Guía</strong><br/><sub>Instrucciones de uso</sub></td>
-</tr>
-</table>
-
-<sub>Material visual original del proyecto. Las credenciales visibles en las copias destinadas a publicación se han ocultado.</sub>
-
-<p align="center"><img src="assets/raio-espectro.gif" width="100%" alt="Línea multicolor animada" /></p>
-
-## Demo interactiva
-
-**Explora RAIO desde tu navegador**, sin instalar la aplicación. La demostración pública permite conocer su interfaz y la experiencia de participación con datos de ejemplo.
-
-<table>
-<tr>
-<td width="55%" align="center"><a href="https://mija450.github.io/RAIO-utea/"><img src="assets/raio-captura-real.png" alt="Vista original de bienvenida de RAIO" width="230" /></a><br/><strong>Explora la experiencia</strong><br/><a href="https://mija450.github.io/RAIO-utea/">Abrir demostración ↗</a></td>
-<td width="45%" align="center"><a href="https://mija450.github.io/RAIO-utea/"><img src="assets/raio-demo-qr.png" width="205" alt="QR de la demo pública de RAIO" /></a><br/><strong>Escanea y explora</strong><br/><sub>Acceso desde tu celular</sub><br/><br/><a href="https://mija450.github.io/RAIO-utea/"><img src="https://img.shields.io/badge/ABRIR%20DEMO-0E8F9C?style=for-the-badge" alt="Abrir demo" /></a></td>
-</tr>
-</table>
-
-> La demostración no es el sistema oficial de recolección de respuestas. Su QR abre la demo pública; no es un código de participación ni un enlace al APK.
-
-<p align="center"><img src="assets/raio-pulso.gif" width="100%" alt="Pulso digital animado" /></p>
-
-## Aporte de RAIO
-
-<table>
-<tr>
-<td width="50%" valign="top"><h3>01 / CONOCER</h3><p>Explora el uso académico y cotidiano del celular mediante un cuestionario.</p></td>
-<td width="50%" valign="top"><h3>02 / VISUALIZAR</h3><p>Consulta información de uso y resultados personales en un formato comprensible.</p></td>
-</tr>
-<tr>
-<td valign="top"><h3>03 / REFLEXIONAR</h3><p>Recibe recomendaciones orientativas para gestionar tus hábitos digitales.</p></td>
-<td valign="top"><h3>04 / CONTRIBUIR</h3><p>Participa voluntariamente en una investigación vinculada a la realidad universitaria.</p></td>
-</tr>
-</table>
-
-### Una propuesta para la comunidad educativa
-
-| Perspectiva | Valor de la propuesta |
-| :--- | :--- |
-| **Estudiantes** | Autoconocimiento y reflexión sobre el uso del celular. |
-| **Docentes** | Una oportunidad para reflexionar sobre el papel de la tecnología en la educación. |
-| **Investigadores y expertos** | Integración de instrumentos, software y procesamiento de información. |
-| **Comunidad educativa** | Innovación aplicada a necesidades del entorno universitario. |
-
-RAIO no diagnostica adicciones ni garantiza mejores calificaciones. Busca analizar asociaciones y ofrecer información orientativa, respetando el alcance de la investigación.
-
-<p align="center"><img src="assets/raio-espectro.gif" width="100%" alt="Línea multicolor animada" /></p>
-
-## Cómo funciona
-
-| Etapa | Experiencia de participación |
-| :---: | :--- |
-| `01` | Accede con tu código y PIN o escanea el QR de tu boleta. |
-| `02` | Lee el consentimiento informado y decide si deseas participar. |
-| `03` | Responde el cuestionario y elige si autorizas la consulta del historial de Android. |
-| `04` | Envía tus respuestas y espera la confirmación de recepción. |
-| `05` | Explora tus resultados y recomendaciones disponibles. |
-
-El historial de Android, cuando está disponible y es autorizado, corresponde a información retrospectiva. No se requiere mantener instalada RAIO durante siete días para obtenerlo. Si existen respuestas pendientes, conserva la aplicación hasta confirmar su envío.
-
-### ¿Qué estudia RAIO?
-
-El proyecto considera cuatro dimensiones independientes: uso académico-técnico, uso no académico, dependencia tecnológica y distracción académica. El rendimiento académico se estudia mediante las calificaciones finales declaradas voluntariamente en el estudio principal. El análisis se orienta a la relación entre variables, no a establecer causalidad.
-
-<p align="center"><img src="assets/raio-pulso.gif" width="100%" alt="Pulso digital animado" /></p>
-
-## Privacidad
-
-La participación es voluntaria y confidencial. Los datos se vinculan mediante códigos de participación. El permiso para consultar estadísticas de uso de Android es opcional y no está diseñado para acceder al contenido de mensajes, fotografías, contactos, contraseñas ni conversaciones.
-
-<details>
-<summary><strong>¿Puedo utilizar RAIO sin otorgar el permiso de uso de aplicaciones?</strong></summary>
-<p>Sí. El acceso a las estadísticas de uso es opcional.</p>
-</details>
-<details>
-<summary><strong>¿Es necesario instalar RAIO para conocer la propuesta?</strong></summary>
-<p>No. La demostración pública permite explorar la experiencia desde el navegador.</p>
-</details>
-<details>
-<summary><strong>¿Debo esperar siete días?</strong></summary>
-<p>No. El periodo corresponde al historial retrospectivo disponible, no a un seguimiento obligatorio.</p>
-</details>
-<details>
-<summary><strong>¿Qué sucede si pierdo la conexión?</strong></summary>
-<p>Conserva la aplicación y sus datos pendientes hasta que puedas verificar la recepción de tus respuestas.</p>
-</details>
-
-<p align="center"><img src="assets/raio-espectro.gif" width="100%" alt="Línea multicolor animada" /></p>
-
-## Tecnología
-
-<p align="center"><img src="assets/banner_2.png" width="100%" alt="Identidad original de RAIO y Flutter" /></p>
-
-RAIO integra una aplicación móvil desarrollada en Flutter, un servidor de gestión de datos y un panel administrativo para apoyar el procesamiento de la información de investigación.
-
-<details>
-<summary><strong>Conocer el enfoque tecnológico</strong></summary>
-<p>Flutter y Dart en la aplicación, PHP y MySQL para la gestión de información, metodología de desarrollo Mobile-D y herramientas de exportación estadística para SPSS. El objetivo es reducir la digitación manual y facilitar el análisis de los datos, manteniendo separados los registros técnicos y los de investigación.</p>
-</details>
-
-<p align="center"><img src="assets/raio-pulso.gif" width="100%" alt="Pulso digital animado" /></p>
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="Línea divisoria multicolor RAIO" />
+</p>
 
 <div align="center">
-  <img src="assets/raio-app-logo.png" alt="Logotipo RAIO" width="88" />
+  <img src="assets/raio-app-logo.png" alt="Logotipo oficial de RAIO" width="84" />
   <h2>RAIO</h2>
+  <p><strong>Research on Academic Interaction and Outcomes</strong></p>
   <p><strong>Investigar · Comprender · Innovar</strong></p>
-  <p><a href="https://mija450.github.io/RAIO-utea/">Explorar demostración</a> · <a href="https://github.com/mija450/RAIO-utea">Repositorio del proyecto</a></p>
+  <p>
+    <a href="https://mija450.github.io/RAIO-utea/"><img src="https://img.shields.io/badge/EXPLORAR-DEMOSTRACIÓN-0E8F9C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explorar demostración" /></a>
+    <a href="https://github.com/mija450/RAIO-utea"><img src="https://img.shields.io/badge/VER-REPOSITORIO-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio del proyecto" /></a>
+  </p>
   <sub>Tecnología aplicada a la educación y la investigación · Cusco, Perú · 2026</sub>
 </div>
-
-<p align="center"><img src="assets/raio-espectro.gif" width="100%" alt="Línea multicolor animada" /></p>
