@@ -2,78 +2,81 @@
   <img src="assets/banner.png" alt="RAIO — Aplicación móvil" width="100%" />
   <h1>RAIO</h1>
   <p><strong>Research on Academic Interaction and Outcomes</strong></p>
-  <p>Aplicación móvil y web para analizar el uso del celular en clase y el rendimiento académico en estudiantes de la Universidad Tecnológica de los Andes (Filial Cusco, semestre 2026-II).</p>
+  <p>Sistema móvil y web desarrollado para la investigación de tesis: <em>«Aplicación móvil para analizar uso de dispositivos móviles y rendimiento académico en universitarios, Universidad Tecnológica de los Andes, Cusco, 2026»</em>.</p>
   <p>
     <a href="https://mija450.github.io/RAIO-utea/"><img src="https://img.shields.io/badge/Probar_demo_web-0E8F9C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Probar demo web" /></a>
     <a href="https://github.com/mija450/RAIO-utea"><img src="https://img.shields.io/badge/Repositorio-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio" /></a>
   </p>
   <p>
-    <a href="#qué-es-raio">Qué es RAIO</a> ·
-    <a href="#pantallas-de-la-aplicación">Pantallas</a> ·
+    <a href="#sobre-el-proyecto-de-tesis">Proyecto de tesis</a> ·
+    <a href="#variables-e-instrumentos">Variables e instrumentos</a> ·
     <a href="#cómo-participar">Cómo participar</a> ·
     <a href="#demo-en-navegador">Demo</a> ·
-    <a href="#privacidad">Privacidad</a> ·
+    <a href="#privacidad-y-ética">Privacidad</a> ·
     <a href="#tecnología">Tecnología</a>
   </p>
 </div>
 
-## Qué es RAIO
+## Sobre el proyecto de tesis
 
-**RAIO** es una aplicación desarrollada para que los estudiantes de pregrado de la **UTEA (Filial Cusco)** puedan evaluar de forma sencilla cómo usan su teléfono inteligente durante las clases presenciales y cómo se relaciona ese hábito con sus resultados del semestre **2026-II**.
+**RAIO** es una aplicación móvil y web desarrollada en el marco de una tesis de pregrado de la **Escuela Profesional de Ingeniería de Sistemas e Informática** de la **Universidad Tecnológica de los Andes (Filial Cusco)** durante el semestre académico **2026-II**.
 
-En lugar de encuestas extensas en papel, la aplicación reúne en un solo flujo un cuestionario breve de 12 preguntas, el registro voluntario de notas finales y un resumen visual con recomendaciones prácticas para organizar mejor la atención en clase.
+El propósito del estudio es analizar la relación entre los hábitos de uso del teléfono inteligente dentro de las clases presenciales y el rendimiento académico de los estudiantes universitarios, evaluando además la funcionalidad y usabilidad del aplicativo construido.
 
-### Qué evalúa el cuestionario
+* **Enfoque y alcance:** Investigación cuantitativa, aplicada con base tecnológica y de diseño no experimental, transversal y correlacional (analiza asociaciones entre variables sin establecer causalidad ni restringir el uso del celular).
+* **Población y muestra:** Dirigida a estudiantes de pregrado mayores de 18 años matriculados en el semestre **2026-II** en la Filial Cusco (marco aproximado de 3 200 estudiantes y muestra probabilística de **344 participantes**).
+* **Aporte práctico:** Sustituye las encuestas en papel y la digitación manual mediante una plataforma integrada que recoge los datos de forma ordenada, calcula automáticamente los indicadores académicos y entrega a cada participante un perfil visual con recomendaciones orientativas de autorregulación digital.
 
-* **Uso académico:** Consulta de lecturas, acceso al aula virtual y desarrollo de actividades indicadas por el docente durante la sesión.
-* **Uso no académico:** Mensajes personales, revisión de redes sociales o videos ajenos al curso mientras se dicta la clase.
-* **Dependencia del dispositivo:** Revisión frecuente del teléfono sin notificaciones o interrupción constante ante cada alerta.
-* **Distracción académica:** Pérdida de atención en las explicaciones del docente, en prácticas o al intentar retomar una actividad de clase.
+## Variables e instrumentos
 
-## Pantallas de la aplicación
+El estudio evalúa dos variables principales mediante instrumentos integrados directamente en **RAIO**:
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <img src="assets/celular_1.png" alt="Pantalla de inicio de RAIO" width="230" /><br />
-      <strong>Inicio y acceso</strong><br />
-      <sub>Ingreso con código y PIN asignados</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <img src="assets/celular_2.png" alt="Cuestionario y registro en RAIO" width="230" /><br />
-      <strong>Cuestionario y notas</strong><br />
-      <sub>12 preguntas y registro de cursos</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <img src="assets/celular_3.png" alt="Resultados y recomendaciones en RAIO" width="230" /><br />
-      <strong>Resultados</strong><br />
-      <sub>Resumen de uso y sugerencias</sub>
-    </td>
-  </tr>
-</table>
+### 1. Uso de dispositivos móviles (Cuestionario digital)
 
-> Si utilizas iPhone o no tienes espacio disponible en tu celular, puedes participar desde cualquier navegador usando la **versión web** de RAIO con las mismas funciones.
+Se mide mediante un cuestionario de **12 ítems** en escala tipo Likert (*1 = Nunca* a *5 = Siempre*), referido a las últimas cuatro semanas de clases presenciales y organizado en cuatro dimensiones independientes (de 3 a 15 puntos cada una):
+
+| Dimensión | Ítems | Aspectos que evalúa en clase |
+| :--- | :---: | :--- |
+| **Uso académico-técnico** | `01 – 03` | Consulta de lecturas, documentos o videos explicativos del tema; acceso al aula virtual o plataformas académicas; y desarrollo de actividades indicadas por el docente. |
+| **Uso no académico** | `04 – 06` | Respuesta a mensajes personales ajenos al curso, revisión de publicaciones o historias en redes sociales y visualización de videos no vinculados a la asignatura. |
+| **Dependencia tecnológica** | `07 – 09` | Revisión del teléfono sin haber recibido notificaciones, dificultad para dejar de usarlo en clase e interrupción inmediata de la actividad ante cada notificación. |
+| **Distracción académica** | `10 – 12` | Pérdida de comprensión de la explicación del docente al usar el celular, dificultad para retomar la actividad de clase y pérdida de indicaciones en prácticas o talleres. |
+
+> De forma complementaria y **totalmente opcional**, los participantes en Android pueden autorizar la lectura retrospectiva de estadísticas generales de uso de los últimos 7 días (promedio diario de pantalla, uso nocturno, número de desbloqueos y aplicaciones más usadas), sin acceder a mensajes, fotografías, contactos ni contenidos.
+
+### 2. Rendimiento académico (Ficha de declaración voluntaria)
+
+Dado que no se accede directamente a los registros administrativos de la universidad, cada participante consulta sus calificaciones finales del semestre **2026-II** en su propio portal estudiantil y registra voluntariamente sus asignaturas cursadas (excluidos los retiros formales), créditos y notas finales en escala vigesimal (`0` a `20`, aprobada `≥ 11`). Con esos datos, **RAIO** valida los rangos y calcula automáticamente dos indicadores:
+
+* **Promedio Ponderado Semestral (PPS):** Media de las notas finales ponderadas por los créditos de cada asignatura (`0.00` a `20.00`).
+* **Tasa de Asignaturas Aprobadas (TAA):** Porcentaje de asignaturas aprobadas respecto al total de asignaturas efectivamente cursadas en el semestre (`0.00 %` a `100.00 %`).
+
+### 3. Verificación de calidad del software
+
+Para comprobar que la aplicación es apta para la recolección de datos, el proyecto evalúa su **adecuación funcional** mediante casos de prueba de caja negra y su **usabilidad** mediante la Escala de Usabilidad del Sistema (**SUS**) aplicada en una prueba piloto de 30 estudiantes.
 
 ## Cómo participar
 
-La participación toma entre **15 y 25 minutos** en total y se realiza en dos etapas:
+La participación toma entre **15 y 25 minutos** en total y se realiza en dos etapas encadenadas:
 
-1. **Acceso:** Ingresas con el código y PIN enviados a tu correo institucional (sin escribir tu nombre ni DNI).
-2. **Consentimiento:** Revisas la información del estudio y confirmas tu participación voluntaria (dirigido a estudiantes de 18 años o más).
-3. **Cuestionario (Etapa 1):** Respondes 12 preguntas sobre el uso de tu celular durante las últimas cuatro semanas de clases presenciales.
-4. **Estadísticas de uso (opcional):** En Android puedes autorizar de forma opcional la lectura del tiempo general de pantalla de los últimos siete días. Si prefieres no hacerlo, continúas igual.
-5. **Registro de calificaciones (Etapa 2):** Con tu portal estudiantil a la vista, ingresas tus asignaturas cursadas, créditos y notas finales del semestre 2026-II (sin incluir retiros). RAIO calcula automáticamente tu **Promedio Ponderado Semestral (PPS)** y tu **Tasa de Asignaturas Aprobadas (TAA)**.
-6. **Resultados:** Al finalizar, visualizas el resumen de tu perfil de uso junto con recomendaciones orientativas.
+1. **Acceso:** Ingresas con el código seudonimizado y PIN enviados a tu correo institucional (sin escribir tu nombre ni DNI).
+2. **Consentimiento informado:** Revisas las condiciones del estudio y confirmas tu participación voluntaria (exclusivo para estudiantes de 18 años o más).
+3. **Cuestionario de uso móvil (Etapa 1):** Respondes las 12 preguntas sobre tus hábitos con el celular en clases presenciales.
+4. **Estadísticas de uso (opcional):** En Android decides si autorizas o no la lectura del historial general de pantalla; si prefieres omitirlo, continúas igual.
+5. **Registro de calificaciones (Etapa 2):** Con tu portal estudiantil a la vista, ingresas tus cursos, créditos y notas finales del 2026-II para el cálculo automático de tu **PPS** y **TAA**.
+6. **Resultados y recomendaciones:** Al finalizar, visualizas el resumen de tus respuestas junto con sugerencias prácticas para gestionar tu atención en clase.
+
+> Si utilizas iPhone o no dispones de espacio en tu teléfono, puedes completar ambas etapas desde cualquier navegador mediante la **versión web** de RAIO con las mismas credenciales.
 
 ## Demo en navegador
 
-Puedes revisar cómo funciona la interfaz de RAIO directamente desde tu navegador o escaneando el código QR, sin necesidad de instalar la aplicación:
+Puedes explorar la interfaz y el flujo completo de RAIO directamente desde tu navegador o escaneando el código QR, sin necesidad de instalar la aplicación:
 
 <table>
   <tr>
     <td width="60%" valign="middle">
       <h3>Demostración pública</h3>
-      <p>Permite recorrer las pantallas del cuestionario y ver un ejemplo de resultados con datos simulados.</p>
+      <p>Permite recorrer las pantallas del cuestionario y visualizar un ejemplo de resultados con datos simulados.</p>
       <p>
         <a href="https://mija450.github.io/RAIO-utea/"><img src="https://img.shields.io/badge/Abrir_demo_web-0E8F9C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo web" /></a>
       </p>
@@ -86,13 +89,15 @@ Puedes revisar cómo funciona la interfaz de RAIO directamente desde tu navegado
   </tr>
 </table>
 
-## Privacidad
+## Privacidad y ética
 
-* **Sin datos personales en la app:** Las respuestas se guardan únicamente bajo un código de participación (por ejemplo, `EST-001`), sin nombres, correos ni número de documento.
-* **Sin bloqueo del teléfono:** RAIO no restringe aplicaciones, no limita el tiempo de uso ni altera la configuración de tu dispositivo.
-* **Sin acceso al portal universitario:** Cada estudiante consulta sus propias calificaciones y las ingresa manualmente.
-* **Permiso de uso opcional:** La lectura de estadísticas de Android solo toma tiempos generales de uso; no accede a mensajes, fotos, contactos, ubicación ni contraseñas.
-* **Retiro voluntario:** Puedes solicitar la eliminación de tus datos dentro del plazo del estudio sin necesidad de dar explicaciones.
+El manejo de la información se rige por principios éticos de investigación y por la **Ley N.° 29733 (Ley de Protección de Datos Personales)**:
+
+* **Datos seudonimizados:** Las respuestas se almacenan vinculadas únicamente a un código de participación (por ejemplo, `EST-001`), sin nombres, correos ni número de documento en la aplicación.
+* **Sin intervención en el dispositivo:** RAIO no bloquea aplicaciones, no limita el tiempo de uso ni modifica la configuración de tu teléfono.
+* **Sin acceso a sistemas institucionales:** Cada estudiante consulta sus propias calificaciones en su portal y las declara voluntariamente.
+* **Permiso de uso opcional:** La lectura de estadísticas de Android solo toma tiempos generales de uso; jamás accede a mensajes, fotos, contactos, ubicación ni contraseñas.
+* **Retiro voluntario:** Puedes solicitar la eliminación de tus datos dentro del plazo establecido en el estudio sin necesidad de dar explicaciones.
 
 <details>
   <summary><strong>Preguntas frecuentes</strong></summary>
@@ -102,7 +107,7 @@ Puedes revisar cómo funciona la interfaz de RAIO directamente desde tu navegado
   <p><strong>¿Qué pasa si pierdo la conexión a internet?</strong><br />
   La aplicación guarda tus respuestas pendientes en el teléfono para enviarlas cuando vuelvas a tener conexión.</p>
   <p><strong>¿RAIO diagnostica adicción al celular?</strong><br />
-  No. No realiza diagnósticos clínicos ni garantiza mejores notas; solo muestra un resumen orientativo de tus hábitos en clase.</p>
+  No. No realiza diagnósticos clínicos ni garantiza mejores notas; solo analiza asociaciones estadísticas y muestra un resumen orientativo de tus hábitos en clase.</p>
 </details>
 
 ## Tecnología
@@ -111,10 +116,10 @@ Puedes revisar cómo funciona la interfaz de RAIO directamente desde tu navegado
   <img src="assets/banner_2.png" width="100%" alt="Tecnología utilizada en RAIO" />
 </p>
 
-RAIO está construida como un sistema cliente-servidor para reducir errores de digitación y facilitar el procesamiento estadístico de los datos:
+RAIO está desarrollada bajo la metodología ágil **Mobile-D** como una arquitectura cliente-servidor que reduce errores de digitación y agiliza el procesamiento estadístico:
 
-* **Aplicación móvil y web:** Desarrollada en **Flutter** y **Dart** bajo la metodología ágil **Mobile-D**.
-* **Servicios y base de datos:** API REST en **PHP** sobre **HTTPS** y almacenamiento relacional en **MySQL**, con exportación estructurada para **SPSS**.
+* **Aplicación móvil y web:** Desarrollada en **Flutter** y **Dart** para dispositivos Android y navegadores web.
+* **Servicios y base de datos:** API REST en **PHP** sobre **HTTPS** y almacenamiento relacional en **MySQL**, con exportación estructurada para análisis en **IBM SPSS Statistics**.
 
 <details>
   <summary><strong>Ver esquema del sistema</strong></summary>
