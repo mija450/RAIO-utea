@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Banner original de RAIO" width="100%" />
+  <a href="https://mija450.github.io/RAIO-utea/"><img src="assets/raio-header-animado.gif" alt="RAIO — Tecnología, educación e investigación" width="100%" /></a>
   <br/><br/>
   <img src="assets/raio-app-logo.png" alt="Logotipo de RAIO" height="75" /> &nbsp;&nbsp; <img src="assets/utea-logo.png" alt="Escudo de la UTEA" height="75" />
   <h1>RAIO</h1>
@@ -10,20 +10,22 @@
   <p><code>EDUCACIÓN / TECNOLOGÍA / INVESTIGACIÓN</code></p>
 </div>
 
----
+<p align="center"><img src="assets/raio-linea-animada.gif" alt="Separador tecnológico animado" width="100%" /></p>
 
 ## 01 / Experiencia interactiva
 
 Explora RAIO directamente desde tu navegador, sin instalar la aplicación. Descubre cómo se presenta el cuestionario, cómo se visualizan los resultados y cómo se ofrecen recomendaciones sobre los hábitos digitales.
 
 <div align="center">
+  <a href="https://mija450.github.io/RAIO-utea/"><img src="assets/raio-demo-qr.png" alt="Código QR de la demo pública" width="180" /></a>
   <p><b><a href="https://mija450.github.io/RAIO-utea/">Abrir demostración de RAIO ↗</a></b></p>
+  <sub>También puedes escanear el QR desde tu celular.</sub>
 </div>
 
 > [!NOTE]
-> La demostración utiliza información ficticia y no registra participaciones reales. El acceso oficial a la investigación se realiza con las credenciales proporcionadas a cada participante.
+> La demostración utiliza información ficticia y no registra participaciones reales. El acceso oficial a la investigación se realiza con las credenciales proporcionadas a cada participante. Este QR abre la demo, no descarga el APK.
 
----
+<p align="center"><img src="assets/raio-linea-animada.gif" alt="Separador tecnológico animado" width="100%" /></p>
 
 ## 02 / Conoce RAIO
 
@@ -40,18 +42,19 @@ El celular nos acompaña al estudiar, comunicarnos, buscar información y entret
 
 La innovación de RAIO consiste en integrar la recopilación de información, el procesamiento de indicadores, los resultados personales y las recomendaciones en una misma experiencia digital. No busca juzgar a los participantes ni garantizar una mejora de sus calificaciones.
 
----
+<p align="center"><img src="assets/raio-linea-animada.gif" alt="Separador tecnológico animado" width="100%" /></p>
 
 ## 03 / Experiencia móvil
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="assets/celular_1.png" alt="Pantalla de inicio de RAIO" width="100%" /><br/><b>01 · Inicio</b></td>
-<td width="50%" align="center"><img src="assets/celular_2.png" alt="Pantalla de bienvenida de RAIO" width="100%" /><br/><b>02 · Bienvenida</b></td>
+<td width="33%" align="center"><img src="assets/celular_1.png" alt="Pantalla de inicio de RAIO" width="100%" /><br/><b>01 · Inicio</b></td>
+<td width="33%" align="center"><img src="assets/celular_2.png" alt="Pantalla de bienvenida de RAIO" width="100%" /><br/><b>02 · Bienvenida</b></td>
+<td width="33%" align="center"><img src="assets/raio-acceso-publico.png" alt="Pantalla de acceso por código y PIN, sin credencial visible" width="100%" /><br/><b>03 · Acceso</b></td>
 </tr>
 </table>
 
-<sub>Capturas del proyecto. La interfaz puede variar según la versión.</sub>
+<sub>Capturas del proyecto. La interfaz puede variar según la versión; el código visible en la captura de acceso ha sido ocultado por privacidad.</sub>
 
 ### ¿Cómo funciona?
 
@@ -64,7 +67,7 @@ La innovación de RAIO consiste en integrar la recopilación de información, el
 | 05 | Envía tus respuestas y comprueba la confirmación de recepción. |
 | 06 | Explora tus resultados, recomendaciones y documentos disponibles. |
 
----
+<p align="center"><img src="assets/raio-linea-animada.gif" alt="Separador tecnológico animado" width="100%" /></p>
 
 ## 04 / Tecnología al servicio de la educación
 
@@ -77,7 +80,7 @@ La innovación de RAIO consiste en integrar la recopilación de información, el
 
 RAIO representa una propuesta que une la formación en ingeniería de sistemas con las necesidades de la investigación universitaria. Los beneficios educativos son potenciales y deben evaluarse mediante evidencia, no mediante promesas.
 
----
+<p align="center"><img src="assets/raio-linea-animada.gif" alt="Separador tecnológico animado" width="100%" /></p>
 
 ## 05 / Investigación y hábitos digitales
 
@@ -102,11 +105,13 @@ El desarrollo contempla instrumentos de investigación, evaluación de confiabil
 </details>
 
 <div align="center">
+  <img src="assets/banner.png" alt="Banner original de RAIO" width="100%" />
+  <br/><br/>
   <img src="assets/universidad.png" alt="Universidad Tecnológica de los Andes, Cusco" width="70%" />
   <p><sub>Contexto universitario · UTEA · Cusco, Perú</sub></p>
 </div>
 
----
+<p align="center"><img src="assets/raio-linea-animada.gif" alt="Separador tecnológico animado" width="100%" /></p>
 
 ## 06 / Privacidad y confianza
 
@@ -131,7 +136,7 @@ El historial de los últimos siete días es retrospectivo; no exige mantener ins
 <p>No. Presenta información descriptiva y recomendaciones orientativas.</p>
 </details>
 
----
+<p align="center"><img src="assets/raio-linea-animada.gif" alt="Separador tecnológico animado" width="100%" /></p>
 
 ## 07 / Desarrollo y proyección
 
@@ -146,7 +151,7 @@ RAIO integra una aplicación móvil, servicios de gestión de información y her
 
 El proyecto busca servir como punto de partida para futuras investigaciones y adaptaciones educativas, sujetas a las evaluaciones y autorizaciones correspondientes.
 
----
+<p align="center"><img src="assets/raio-linea-animada.gif" alt="Separador tecnológico animado" width="100%" /></p>
 
 <div align="center">
 <img src="assets/raio-app-logo.png" width="75" alt="RAIO" />
