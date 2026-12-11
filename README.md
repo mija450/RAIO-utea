@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="assets/raio-app-logo.png" alt="Logotipo de RAIO" width="112" />
+  <img src="assets/banner.png" alt="Banner oficial de RAIO" width="100%" />
+  <br/><br/>
+  <p><img src="assets/raio-app-logo.png" alt="Logotipo de RAIO" height="78" /> &nbsp;&nbsp;&nbsp; <img src="assets/utea-logo.png" alt="Escudo de la Universidad Tecnológica de los Andes" height="78" /></p>
   <h1>RAIO</h1>
   <p><strong>Research on Academic Interaction and Outcomes</strong></p>
   <h3>Conoce tus hábitos digitales. Descubre nuevas formas de aprovechar tu celular.</h3>
@@ -10,7 +12,7 @@
   <p><a href="#qué-es-raio">Acerca de RAIO</a> · <a href="#cómo-funciona">Cómo funciona</a> · <a href="#privacidad-y-confianza">Privacidad</a> · <a href="#preguntas-frecuentes">Preguntas frecuentes</a></p>
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ## ¿Qué es RAIO?
 
@@ -37,7 +39,7 @@ RAIO busca ir más allá de trasladar un cuestionario en papel a una pantalla. S
 
 El valor de RAIO está en conectar las necesidades de la investigación con una experiencia útil para quienes participan en ella.
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ## Conoce la aplicación
 
@@ -81,7 +83,7 @@ El valor de RAIO está en conectar las necesidades de la investigación con una 
 5. **Envía tus respuestas.** Comprueba que RAIO confirme su recepción. Si quedan datos pendientes, conserva la aplicación hasta completar el envío.
 6. **Consulta tus resultados.** Explora tu perfil descriptivo, las recomendaciones y los documentos disponibles, cuando corresponda.
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ## Una mirada desde la comunidad educativa
 
@@ -97,7 +99,7 @@ La propuesta puede contribuir a comprender el papel de los dispositivos móviles
 
 RAIO vincula el desarrollo de software con la investigación científica. La integración de instrumentos, el procesamiento de indicadores y la exportación de datos facilitan la organización del estudio, manteniendo la distinción entre los resultados de investigación y la evaluación del funcionamiento de la aplicación.
 
-Estas perspectivas describen el propósito y potencial de RAIO; no constituyen testimonios, dictámenes de expertos ni resultados de eficacia educativa.
+
 
 ## Investigación y educación
 
@@ -116,9 +118,19 @@ El estudio principal considera también indicadores de rendimiento académico ob
 
 El proyecto contempla la validación de contenido del cuestionario y la evaluación de la confiabilidad, la usabilidad y el funcionamiento del software. La validación del instrumento no equivale a una certificación de toda la aplicación.
 
+> Proyecto de investigación: «Aplicación móvil para analizar uso de dispositivos móviles y rendimiento académico en universitarios, Universidad Tecnológica de los Andes, Cusco, 2026».
+
 La investigación busca analizar asociaciones, no demostrar que el celular sea la causa de determinadas calificaciones. Las recomendaciones de RAIO son orientativas y no constituyen diagnósticos.
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
+
+## Contexto universitario
+
+<div align="center">
+  <img src="assets/universidad.png" alt="Universidad Tecnológica de los Andes, filial Cusco" width="75%" />
+  <p><strong>Universidad Tecnológica de los Andes · Cusco, Perú</strong></p>
+  <p><sub>Una propuesta de investigación y desarrollo tecnológico en el ámbito universitario.</sub></p>
+</div>
 
 ## Privacidad y confianza
 
@@ -159,7 +171,7 @@ La información del dispositivo es complementaria y no sustituye las respuestas 
   <p>RAIO brinda información y recomendaciones orientativas. No garantiza una mejora de las calificaciones ni reemplaza los hábitos de estudio.</p>
 </details>
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ## Tecnología y desarrollo
 
@@ -179,13 +191,14 @@ RAIO integra una aplicación móvil, servicios de recepción de información y u
     <img src="assets/raio-arquitectura.svg" alt="Arquitectura general de RAIO" width="100%" />
   </div>
   <p>La aplicación comunica las respuestas con los servicios del sistema, que permiten su almacenamiento y posterior gestión en el panel autorizado. El procesamiento de datos contempla exportaciones compatibles con Excel y SPSS.</p>
+  <div align="center"><img src="docs/diagramas/raio_er.png" alt="Diagrama del modelo de datos de RAIO" width="90%" /></div>
 </details>
 
 ## Proyección
 
 RAIO busca mostrar cómo la tecnología puede contribuir a la investigación educativa y fomentar la reflexión sobre los hábitos digitales. Su propuesta puede servir como punto de partida para futuras investigaciones y adaptaciones a otros contextos universitarios, sujetas a las evaluaciones y autorizaciones correspondientes.
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 <div align="center">
   <strong>RAIO</strong><br/>
