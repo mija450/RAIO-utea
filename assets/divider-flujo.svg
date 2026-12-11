@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 4" width="100%" height="4" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="pulso-cian" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D2D3" stop-opacity="0" />
+      <stop offset="60%" stop-color="#00D2D3" stop-opacity="1" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pulso-azul" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0" />
+      <stop offset="60%" stop-color="#2563EB" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0E8F9C" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="4" rx="2" fill="#64748B" fill-opacity="0.22" />
+  <rect x="-260" y="0" width="260" height="4" rx="2" fill="url(#pulso-cian)">
+    <animate attributeName="x" from="-260" to="1200" dur="2.6s" repeatCount="indefinite" />
+  </rect>
+  <rect x="-220" y="0" width="220" height="4" rx="2" fill="url(#pulso-azul)">
+    <animate attributeName="x" from="-220" to="1200" dur="3.8s" begin="1.1s" repeatCount="indefinite" />
+  </rect>
+</svg>
