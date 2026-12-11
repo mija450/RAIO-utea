@@ -5,34 +5,34 @@
   <p><strong>Conoce tus hábitos digitales. Comprende tu relación con el celular en clase.</strong></p>
   <p>
     <a href="https://mija450.github.io/RAIO-utea/"><img src="https://img.shields.io/badge/EXPLORAR-DEMO%20INTERACTIVA-0E8F9C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explorar demo interactiva" /></a>
-    <a href="https://github.com/mija450/RAIO-utea"><img src="https://img.shields.io/badge/VER-REPOSITORIO-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio del proyecto" /></a>
+    <a href="https://github.com/mija450/RAIO-utea"><img src="https://img.shields.io/badge/PROYECTO-GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio de RAIO" /></a>
   </p>
   <p>
-    <a href="#qué-es-raio">¿Qué es RAIO?</a> ·
-    <a href="#la-app-por-dentro">La app por dentro</a> ·
-    <a href="#cómo-participar">Cómo participar</a> ·
+    <a href="#conoce-raio">Conoce RAIO</a> ·
+    <a href="#experiencia-en-la-aplicación">Aplicación</a> ·
+    <a href="#cómo-participar">Participación</a> ·
     <a href="#demo-interactiva">Demo</a> ·
-    <a href="#tu-privacidad">Privacidad</a> ·
+    <a href="#privacidad-y-alcance">Privacidad</a> ·
     <a href="#tecnología-y-proyección">Tecnología</a>
   </p>
-  <p><code>VIDA UNIVERSITARIA</code>   <code>HÁBITOS DIGITALES</code>   <code>UTEA · CUSCO 2026-II</code></p>
+  <p><code>EDUCACIÓN SUPERIOR</code>   <code>HÁBITOS DIGITALES</code>   <code>INVESTIGACIÓN</code></p>
 </div>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="Separador visual RAIO" /></p>
 
-## Qué es RAIO
+## Conoce RAIO
 
-`01 / SOBRE LA APLICACIÓN`
+`01 / PRESENTACIÓN`
 
-Todos llevamos el celular a clases: lo usamos para revisar diapositivas, entrar al aula virtual o hacer búsquedas rápidas, pero también para responder mensajes, ver redes sociales o distraernos sin darnos cuenta.
+El teléfono móvil forma parte de la vida universitaria cotidiana: se utiliza para consultar materiales, revisar el aula virtual o buscar información, pero también puede convertirse en una fuente de distracción durante las clases.
 
-**RAIO** es una aplicación creada para estudiantes de la **Universidad Tecnológica de los Andes (Filial Cusco)** que te permite descubrir de forma sencilla y visual cómo usas tu teléfono en clases y cómo se relaciona ese hábito con tus resultados académicos del semestre **2026-II**[cite: 5].
+**RAIO** es una aplicación móvil desarrollada en el marco de una investigación académica en la **Universidad Tecnológica de los Andes (Filial Cusco)** para analizar cómo utilizan su teléfono inteligente los estudiantes en clases presenciales y cómo se relaciona ese uso con su rendimiento académico en el semestre **2026-II**.
 
 <table>
   <tr>
     <td width="55%" valign="middle">
-      <h3>Mucho más que llenar una encuesta</h3>
-      <p>En lugar de formularios largos o en papel, RAIO reúne en un solo lugar un cuestionario rápido de 12 preguntas, el cálculo automático de tu promedio y cursos aprobados, y un resumen visual con consejos prácticos para mejorar tu concentración en clase[cite: 5].</p>
+      <h3>Más que una encuesta digital</h3>
+      <p>RAIO integra en una sola experiencia un cuestionario breve de 12 preguntas, el registro voluntario de calificaciones finales para calcular automáticamente el promedio ponderado y el porcentaje de cursos aprobados, y un resumen visual con recomendaciones orientativas.</p>
       <p><strong>Investigar · Comprender · Innovar</strong></p>
     </td>
     <td width="45%" align="center">
@@ -41,170 +41,170 @@ Todos llevamos el celular a clases: lo usamos para revisar diapositivas, entrar 
   </tr>
 </table>
 
-### ¿Qué analiza RAIO en tu día a día universitario?
+### ¿Qué evalúa RAIO?
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>📚 01 / Uso para estudiar</h4>
-      <p>Qué tanto aprovechas tu celular en clase para revisar lecturas, entrar al aula virtual o resolver actividades indicadas por el docente[cite: 5].</p>
+      <h4>01 / Uso académico</h4>
+      <p>Frecuencia con la que empleas el celular en clase para consultar lecturas, ingresar al aula virtual o realizar actividades indicadas por el docente.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>💬 02 / Uso personal en clase</h4>
-      <p>Con qué frecuencia respondes chats personales, revisas redes sociales o miras videos ajenos al curso mientras estás en aula[cite: 5].</p>
+      <h4>02 / Uso no académico</h4>
+      <p>Frecuencia con la que utilizas el teléfono durante la sesión para responder mensajes personales, revisar redes sociales o ver videos ajenos al curso.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🔔 03 / Impulso de revisar el teléfono</h4>
-      <p>Qué tan difícil te resulta dejar el celular de lado o si interrumpes lo que haces cada vez que llega una notificación[cite: 5].</p>
+      <h4>03 / Dependencia del dispositivo</h4>
+      <p>Dificultad para dejar de revisar el celular en clase o interrupción constante de lo que estás haciendo ante cada notificación.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>🎯 04 / Distracción en clase</h4>
-      <p>Cuánto afecta el uso del móvil a tu atención: si pierdes el hilo de la explicación o indicaciones importantes en talleres y prácticas[cite: 5].</p>
+      <h4>04 / Distracción académica</h4>
+      <p>Interferencia en la atención durante las explicaciones del docente, en el desarrollo de prácticas o al retomar una actividad de clase.</p>
     </td>
   </tr>
 </table>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="Separador visual RAIO" /></p>
 
-## La app por dentro
+## Experiencia en la aplicación
 
-`02 / INTERFAZ Y EXPERIENCIA`
+`02 / INTERFAZ DE USUARIO`
 
-Un vistazo a las pantallas reales de **RAIO**, diseñadas para que cualquier estudiante pueda navegar de forma intuitiva, clara y sin complicaciones[cite: 5].
+Una vista previa de las pantallas principales de **RAIO**, diseñadas para facilitar una participación clara y ordenada desde el teléfono móvil.
 
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
-      <img src="assets/celular_1.png" alt="Pantalla inicial y bienvenida de RAIO" width="230" /><br />
-      <strong>01 — Inicio y bienvenida</strong><br />
-      <sub>Presentación clara de la app y acceso rápido</sub>
+      <img src="assets/celular_1.png" alt="Pantalla de inicio de RAIO" width="230" /><br />
+      <strong>01 — Inicio</strong><br />
+      <sub>Presentación e ingreso con credencial</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <img src="assets/celular_2.png" alt="Pantalla de cuestionario interactivo en RAIO" width="230" /><br />
-      <strong>02 — Cuestionario y registro</strong><br />
-      <sub>Preguntas breves y declaración sencilla de notas</sub>
+      <img src="assets/celular_2.png" alt="Pantalla del cuestionario en RAIO" width="230" /><br />
+      <strong>02 — Cuestionario</strong><br />
+      <sub>Preguntas breves y registro de notas</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <img src="assets/celular_3.png" alt="Pantalla de resultados y recomendaciones en RAIO" width="230" /><br />
-      <strong>03 — Resultados y consejos</strong><br />
-      <sub>Tu perfil de uso y recomendaciones personalizadas</sub>
+      <img src="assets/celular_3.png" alt="Pantalla de resultados en RAIO" width="230" /><br />
+      <strong>03 — Resultados</strong><br />
+      <sub>Resumen visual y recomendaciones</sub>
     </td>
   </tr>
 </table>
 
-> **¿No usas Android o tienes poco espacio?** No hay problema. RAIO también cuenta con una **versión web** con las mismas funciones para que participes desde iPhone, laptop o cualquier navegador[cite: 5].
+> Para quienes no dispongan de un dispositivo Android, RAIO cuenta además con una **versión web** accesible desde cualquier navegador.
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="Separador visual RAIO" /></p>
 
 ## Cómo participar
 
-`03 / PASO A PASO PARA ESTUDIANTES`
+`03 / ETAPAS DE PARTICIPACIÓN`
 
-Participar toma alrededor de **15 a 25 minutos en total** y se divide en dos etapas sencillas[cite: 5]:
+La participación se organiza en dos etapas breves y toma aproximadamente entre **15 y 25 minutos en total**:
 
-| Paso | ¿Qué haces en RAIO? | Detalles importantes |
+| Etapa | Actividad en RAIO | Descripción |
 | :---: | :--- | :--- |
-| **`01`** | **Ingresa con tu credencial** | Usa el código y PIN (o QR) enviados a tu correo institucional[cite: 5]. |
-| **`02`** | **Lee y acepta participar** | Revisas el consentimiento informado y confirmas si deseas continuar (para mayores de 18 años)[cite: 5]. |
-| **`03`** | **Responde 12 preguntas rápidas** | Piensas en cómo usaste tu celular durante las últimas 4 semanas de clases presenciales[cite: 5]. |
-| **`04`** | **Permiso de uso (opcional)** | Puedes autorizar que RAIO vea tus estadísticas generales de pantalla de Android de los últimos 7 días. Si prefieres no activarlo, continúas igual[cite: 5]. |
-| **`05`** | **Registra tus notas del 2026-II** | Con tu portal estudiantil a la vista, ingresas tus cursos, créditos y notas finales (sin contar cursos retirados). RAIO calcula al instante tu **Promedio Ponderado (PPS)** y tu **porcentaje de cursos aprobados (TAA)**[cite: 5]. |
-| **`06`** | **Mira tu perfil y consejos** | Al finalizar, recibes tus resultados visuales y sugerencias para equilibrar el uso del celular en tus estudios[cite: 5]. |
+| **`01`** | **Ingreso con código y PIN** | Accedes con la credencial enviada a tu correo institucional, sin ingresar tu nombre ni DNI. |
+| **`02`** | **Consentimiento informado** | Revisas las condiciones del estudio y decides libremente si deseas participar (dirigido a estudiantes de 18 años o más). |
+| **`03`** | **Cuestionario de hábitos de uso** | Respondes 12 afirmaciones sobre el uso de tu celular durante las últimas cuatro semanas de clases presenciales. |
+| **`04`** | **Estadísticas de uso (opcional)** | En Android puedes autorizar de forma opcional la lectura del tiempo general de pantalla de los últimos siete días; si prefieres no hacerlo, continúas con normalidad. |
+| **`05`** | **Declaración de calificaciones** | Con tu portal estudiantil a la vista, registras tus asignaturas cursadas, créditos y notas finales del semestre 2026-II (excluidos los retiros). RAIO calcula automáticamente tu **Promedio Ponderado Semestral (PPS)** y tu **Tasa de Asignaturas Aprobadas (TAA)**. |
+| **`06`** | **Consulta de resultados** | Visualizas el resumen de tus respuestas junto con recomendaciones prácticas de autorregulación digital. |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="Separador visual RAIO" /></p>
 
 ## Demo interactiva
 
-`04 / PRUEBA LA EXPERIENCIA SIN INSTALAR NADA`
+`04 / EXPLORACIÓN EN NAVEGADOR`
 
-¿Quieres ver cómo funciona RAIO antes de descargarla? Abre la **demostración pública** desde tu navegador o escanea el código QR desde tu celular para recorrer toda la experiencia con datos de ejemplo[cite: 3, 5].
+Puedes conocer la interfaz y el flujo completo de **RAIO** directamente desde tu navegador web o escaneando el código QR, sin necesidad de instalar la aplicación.
 
 <table>
   <tr>
     <td width="55%" align="center" valign="middle">
-      <img src="assets/utea-logo.png" alt="Universidad Tecnológica de los Andes" width="76" />
-      <h3>Explora RAIO en tu navegador</h3>
-      <p>Conoce las pantallas, prueba el flujo del cuestionario y visualiza cómo se muestran los resultados de ejemplo sin necesidad de instalar el APK[cite: 3, 5].</p>
+      <img src="assets/utea-logo.png" alt="Universidad Tecnológica de los Andes" width="72" />
+      <h3>Explora la demostración pública</h3>
+      <p>Recorre las pantallas del cuestionario y observa cómo se presentan los resultados utilizando datos de ejemplo.</p>
       <p>
-        <a href="https://mija450.github.io/RAIO-utea/"><img src="https://img.shields.io/badge/ABRIR%20DEMO%20WEB-0E8F9C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo web" /></a>
+        <a href="https://mija450.github.io/RAIO-utea/"><img src="https://img.shields.io/badge/ABRIR%20DEMO-0E8F9C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo" /></a>
       </p>
     </td>
     <td width="45%" align="center" valign="middle">
       <a href="https://mija450.github.io/RAIO-utea/"><img src="assets/qr.png" width="190" alt="Código QR de la demo pública de RAIO" /></a><br />
-      <strong>Escanea con tu cámara</strong><br />
-      <sub>Acceso directo a la demo pública[cite: 3]</sub>
+      <strong>Escanear QR</strong><br />
+      <sub>Acceso directo desde el celular</sub>
     </td>
   </tr>
 </table>
 
-> **Nota:** La demo web usa datos simulados para mostrar la interfaz; no registra respuestas oficiales ni reemplaza tu código de participación[cite: 3].
+> La demostración emplea datos simulados con fines ilustrativos y no corresponde al sistema oficial de recolección de respuestas.
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="Separador visual RAIO" /></p>
 
-## Tu privacidad
+## Privacidad y alcance
 
-`05 / TRANSPARENCIA Y CONTROL TOTAL`
+`05 / CONSIDERACIONES ÉTICAS`
 
-Tu participación es **100 % voluntaria y confidencial**[cite: 5]. RAIO fue diseñado respetando tu privacidad desde el primer momento[cite: 5]:
+La participación en el estudio es voluntaria y confidencial:
 
-* **Sin nombres ni DNI en la app:** Tus respuestas se guardan asociadas únicamente a un código de participación (por ejemplo, `EST-001`), nunca junto a tu nombre o correo[cite: 5].
-* **No bloquea tu teléfono:** RAIO no limita tus aplicaciones, no pone temporizadores forzados ni restringe el uso de tu celular[cite: 5].
-* **No entra a tu portal universitario:** Tú mismo consultas tus notas en tu portal y las registras voluntariamente dentro de la app[cite: 5].
-* **Sin acceso a tu información personal:** El permiso de estadísticas de uso de Android es opcional y solo lee tiempos generales de uso; jamás accede a mensajes, fotos, contactos, ubicación ni contraseñas[cite: 5].
-* **Derecho a retirarte:** Si en algún momento decides retirar tus datos del estudio, puedes solicitarlo sin dar explicaciones[cite: 5].
+* **Identificación mediante código:** Los registros se vinculan únicamente a un código de participación (por ejemplo, `EST-001`), sin almacenar nombres ni números de documento en la aplicación.
+* **Sin intervención en el dispositivo:** RAIO no bloquea aplicaciones, no restringe funciones ni modifica la configuración de tu teléfono.
+* **Sin acceso a sistemas institucionales:** El estudiante consulta sus propias calificaciones en su portal y las declara voluntariamente dentro de la plataforma.
+* **Permiso de uso opcional:** La lectura de estadísticas generales de Android no accede al contenido de mensajes, fotografías, contactos, ubicación ni contraseñas.
+* **Retiro voluntario:** Cada participante puede solicitar el retiro de sus datos del estudio dentro del plazo establecido, sin necesidad de justificación.
 
 <details>
-  <summary><strong>Preguntas frecuentes de los estudiantes</strong></summary>
+  <summary><strong>Preguntas frecuentes</strong></summary>
   <br />
-  <p><strong>¿Tengo que dejar instalada la app durante 7 días para participar?</strong><br />
-  No[cite: 3, 5]. Si decides autorizar las estadísticas de uso de Android, la app consulta el historial de los últimos días que tu propio teléfono ya tiene guardado[cite: 5]. Solo asegúrate de mantenerla instalada hasta confirmar que tus respuestas se enviaron correctamente[cite: 3, 5].</p>
-  <p><strong>¿Qué pasa si se me va el internet mientras respondo?</strong><br />
-  RAIO conserva tu avance pendiente en el dispositivo para que puedas completar el envío en cuanto recuperes la conexión[cite: 3, 5].</p>
-  <p><strong>¿La app me va a decir si tengo adicción al celular?</strong><br />
-  No[cite: 3]. RAIO no hace diagnósticos médicos ni psicológicos; te muestra un perfil orientativo de tus hábitos digitales para que tú mismo reflexiones sobre cómo organizas tu atención[cite: 3, 5].</p>
+  <p><strong>¿Es necesario mantener instalada la aplicación durante siete días?</strong><br />
+  No. Cuando se autoriza el permiso de uso en Android, la aplicación consulta el historial retrospectivo ya registrado por el sistema. Solo se recomienda conservarla hasta confirmar el envío de las respuestas.</p>
+  <p><strong>¿Qué ocurre si se interrumpe la conexión a internet?</strong><br />
+  Los datos pendientes se conservan de forma local en el dispositivo para completar el envío cuando se restablezca la conexión.</p>
+  <p><strong>¿RAIO realiza diagnósticos clínicos o psicológicos?</strong><br />
+  No. RAIO no diagnostica adicciones ni garantiza mejores calificaciones; su propósito es analizar asociaciones estadísticas y brindar información orientativa.</p>
 </details>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="Separador visual RAIO" /></p>
 
 ## Tecnología y proyección
 
-`06 / DETRÁS DE RAIO`
+`06 / DESARROLLO`
 
 <p align="center">
   <img src="assets/banner_2.png" width="100%" alt="Identidad tecnológica de RAIO y Flutter" />
 </p>
 
-**RAIO** combina una aplicación móvil en **Flutter** (y su versión web complementaria) con servicios de validación segura y un panel de procesamiento estadístico que evita errores de digitación manual y facilita el análisis de datos en investigación educativa[cite: 5].
+RAIO combina una aplicación móvil multiplataforma con servicios de validación y una base de datos estructurada para reducir errores de transcripción manual y facilitar el análisis estadístico en investigación educativa.
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h4>📱 App Móvil y Web</h4>
-      <p><code>Flutter</code> · <code>Dart</code> · <code>Web</code></p>
+      <h4>Aplicación móvil y web</h4>
+      <p><code>Flutter</code> · <code>Dart</code></p>
       <ul>
-        <li>Cuestionario interactivo de 12 ítems[cite: 5].</li>
-        <li>Cálculo automático de PPS y TAA[cite: 5].</li>
-        <li>Perfil visual con recomendaciones[cite: 5].</li>
+        <li>Cuestionario digital de 12 ítems.</li>
+        <li>Cálculo automático de PPS y TAA.</li>
+        <li>Perfil visual con recomendaciones.</li>
       </ul>
     </td>
     <td width="33%" valign="top">
-      <h4>⚙️ Servicios y Validación</h4>
-      <p><code>PHP</code> · <code>API REST</code> · <code>HTTPS</code></p>
+      <h4>Servicios de recepción</h4>
+      <p><code>PHP</code> · <code>HTTPS</code></p>
       <ul>
-        <li>Acceso con código seudonimizado y PIN[cite: 5].</li>
-        <li>Validación automática de rangos y notas[cite: 5].</li>
-        <li>Envío único por etapa sin duplicados[cite: 5].</li>
+        <li>Validación de código y PIN.</li>
+        <li>Verificación de rangos de notas.</li>
+        <li>Control de envío único por etapa.</li>
       </ul>
     </td>
     <td width="33%" valign="top">
-      <h4>📊 Datos y Análisis</h4>
+      <h4>Gestión y análisis</h4>
       <p><code>MySQL</code> · <code>SPSS</code></p>
       <ul>
-        <li>Almacenamiento seguro y cifrado[cite: 5].</li>
-        <li>Exportación directa para análisis estadístico[cite: 5].</li>
-        <li>Base adaptable a otros contextos universitarios[cite: 1].</li>
+        <li>Almacenamiento estructurado de datos.</li>
+        <li>Exportación para análisis estadístico.</li>
+        <li>Adaptable a otros contextos universitarios.</li>
       </ul>
     </td>
   </tr>
@@ -219,12 +219,12 @@ Tu participación es **100 % voluntaria y confidencial**[cite: 5]. RAIO fue dise
 </p>
 
 <details>
-  <summary><strong>Ver esquema técnico y arquitectura del sistema</strong></summary>
+  <summary><strong>Ver esquema general del sistema</strong></summary>
   <br />
   <p align="center">
-    <img src="assets/raio-arquitectura.svg" alt="Arquitectura técnica de RAIO" width="100%" />
+    <img src="assets/raio-arquitectura.svg" alt="Esquema general del sistema RAIO" width="100%" />
   </p>
-  <p>El sistema separa los datos de contacto de los registros del estudio mediante códigos seudonimizados, aplicando validación de entrada en cliente y servidor antes de consolidar los indicadores académicos (PPS y TAA) para su análisis estadístico[cite: 5].</p>
+  <p>El sistema separa los datos de identificación de los registros del estudio mediante códigos de participación, aplicando validaciones automáticas antes de consolidar los indicadores académicos para su análisis.</p>
 </details>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="Separador visual RAIO" /></p>
@@ -238,5 +238,5 @@ Tu participación es **100 % voluntaria y confidencial**[cite: 5]. RAIO fue dise
     <a href="https://mija450.github.io/RAIO-utea/">Explorar demostración</a> ·
     <a href="https://github.com/mija450/RAIO-utea">Repositorio del proyecto</a>
   </p>
-  <sub>Tecnología aplicada a la educación y la investigación · Universidad Tecnológica de los Andes · Cusco, Perú · 2026[cite: 5]</sub>
+  <sub>Tecnología aplicada a la educación y la investigación · Universidad Tecnológica de los Andes · Cusco, Perú · 2026</sub>
 </div>
