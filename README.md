@@ -1,185 +1,161 @@
 <div align="center">
-  <img src="assets/raio-visual/banner.png" alt="RAIO — banner original del proyecto" width="100%" />
-  <br/>
-  <img src="assets/raio-visual/encabezado.gif" alt="RAIO — presentación tecnológica animada" width="100%" />
+  <img src="assets/raio-portada.gif" alt="RAIO: tecnología e investigación educativa — encabezado animado" width="100%" />
   <h1>RAIO</h1>
   <p><strong>Research on Academic Interaction and Outcomes</strong></p>
-  <p>Una nueva forma de comprender nuestros hábitos digitales.</p>
-  <p><a href="https://mija450.github.io/RAIO-utea/"><strong>▶ EXPLORAR DEMO INTERACTIVA</strong></a></p>
-  <p><a href="#la-aplicación">Aplicación</a> &nbsp; · &nbsp; <a href="#galería-visual">Galería</a> &nbsp; · &nbsp; <a href="#demo-interactiva">Demo</a> &nbsp; · &nbsp; <a href="#privacidad">Privacidad</a> &nbsp; · &nbsp; <a href="#tecnología">Tecnología</a></p>
-  <p><code>ANDROID</code> &nbsp; <code>EDUCACIÓN</code> &nbsp; <code>INVESTIGACIÓN</code></p>
+  <p><strong>Conoce tus hábitos digitales. Comprende tu relación con la tecnología.</strong></p>
+  <p>
+    <a href="https://mija450.github.io/RAIO-utea/"><img src="https://img.shields.io/badge/EXPLORAR-DEMO%20INTERACTIVA-0E8F9C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explorar demo interactiva" /></a>
+    <a href="https://github.com/mija450/RAIO-utea"><img src="https://img.shields.io/badge/PROYECTO-GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio de RAIO" /></a>
+  </p>
+  <p><a href="#experiencia-móvil">Experiencia</a> · <a href="#demo-interactiva">Demo</a> · <a href="#aporte-de-raio">Innovación</a> · <a href="#privacidad">Privacidad</a> · <a href="#tecnología">Tecnología</a></p>
+  <p><code>EDUCACIÓN SUPERIOR</code> &nbsp; <code>HÁBITOS DIGITALES</code> &nbsp; <code>INVESTIGACIÓN</code></p>
 </div>
 
-<p align="center"><img src="assets/raio-visual/espectro.gif" width="100%" alt="Separador de colores animado" /></p>
+<p align="center"><img src="assets/raio-espectro.gif" width="100%" alt="Línea multicolor animada" /></p>
 
-## La aplicación
+## 01 / Conoce RAIO
 
-### Tecnología al servicio de la educación
+El teléfono móvil forma parte de nuestra vida académica y cotidiana. Lo utilizamos para aprender, comunicarnos, consultar información y entretenernos. Pero, ¿qué sabemos realmente sobre nuestros hábitos digitales?
 
-El celular nos acompaña al estudiar, comunicarnos, buscar información y entretenernos. Sin embargo, pocas veces nos detenemos a conocer cómo lo utilizamos y qué lugar ocupa en nuestra vida académica.
+**RAIO** es una aplicación móvil de investigación académica que busca comprender cómo utilizamos nuestros dispositivos móviles y analizar la relación de ese uso con el rendimiento académico en estudiantes universitarios.
 
-**RAIO** es una aplicación móvil de investigación académica que busca comprender el uso de los dispositivos móviles y analizar su relación con el rendimiento académico en estudiantes universitarios.
-
-Su propuesta reúne la recopilación de información, el procesamiento de indicadores, la visualización de resultados personales y las recomendaciones orientativas en una misma experiencia digital.
+Su propuesta reúne un cuestionario digital, la consulta opcional del historial de uso de Android, resultados visuales y recomendaciones personalizadas en una misma experiencia.
 
 <table>
 <tr>
-<td width="50%" valign="top"><h3>01 / CONOCER</h3>Explora tus hábitos de uso del celular mediante un cuestionario digital y, si lo autorizas, el historial de uso disponible.</td>
-<td width="50%" valign="top"><h3>02 / COMPRENDER</h3>Consulta tus resultados de forma visual y sencilla, sin necesidad de interpretar tablas estadísticas.</td>
-</tr>
-<tr>
-<td valign="top"><h3>03 / REFLEXIONAR</h3>Recibe recomendaciones orientativas para gestionar mejor el tiempo y los hábitos digitales.</td>
-<td valign="top"><h3>04 / CONTRIBUIR</h3>Participa voluntariamente en una investigación que conecta tecnología y realidad educativa.</td>
+<td width="54%" valign="middle">
+<h3>Más que una encuesta digital</h3>
+<p>RAIO transforma la participación en una experiencia que permite conocer, explorar y reflexionar sobre el uso del celular. La tecnología facilita la recopilación y el procesamiento de información, sin sustituir el rigor de una investigación académica.</p>
+<p><strong>Investigar · Comprender · Innovar</strong></p>
+</td>
+<td width="46%" align="center"><img src="assets/raio-foto-uso.jpg" alt="Fotografía del proyecto: cuestionario RAIO en un teléfono" width="100%" /></td>
 </tr>
 </table>
 
-<p align="center"><img src="assets/raio-visual/linea.gif" width="100%" alt="Pulso digital animado" /></p>
+<p align="center"><img src="assets/raio-pulso.gif" width="100%" alt="Pulso digital animado" /></p>
 
-## Galería visual
+## Experiencia móvil
 
-<p align="center"><img src="assets/raio-visual/galeria.gif" width="100%" alt="Galería animada de las pantallas originales de RAIO" /></p>
+Una mirada a la interfaz del proyecto, desde el inicio hasta las instrucciones de participación.
+
+<p align="center"><img src="assets/raio-galeria.gif" width="100%" alt="Presentación animada de cuatro pantallas originales de RAIO" /></p>
 
 <table>
 <tr>
-<td width="25%" align="center"><img src="assets/raio-visual/inicio.png" width="100%" alt="Inicio de RAIO" /><br/><strong>01 · Inicio</strong></td>
-<td width="25%" align="center"><img src="assets/raio-visual/bienvenida.png" width="100%" alt="Bienvenida de RAIO" /><br/><strong>02 · Bienvenida</strong></td>
-<td width="25%" align="center"><img src="assets/raio-visual/acceso.png" width="100%" alt="Acceso de participantes" /><br/><strong>03 · Acceso</strong></td>
-<td width="25%" align="center"><img src="assets/raio-visual/guia.png" width="100%" alt="Guía de participación" /><br/><strong>04 · Guía</strong></td>
+<td width="50%" align="center"><img src="assets/raio-inicio.png" alt="Pantalla de inicio RAIO" width="240" /><br/><strong>01 — Inicio</strong><br/><sub>Identidad visual de la aplicación</sub></td>
+<td width="50%" align="center"><img src="assets/raio-bienvenida.png" alt="Pantalla de bienvenida RAIO" width="240" /><br/><strong>02 — Bienvenida</strong><br/><sub>Conoce la propuesta</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="assets/raio-acceso.png" alt="Pantalla de acceso con credenciales ocultas" width="240" /><br/><strong>03 — Acceso</strong><br/><sub>Código, PIN o QR de participación</sub></td>
+<td align="center"><img src="assets/raio-guia.png" alt="Guía de participación RAIO" width="240" /><br/><strong>04 — Guía</strong><br/><sub>Instrucciones de uso</sub></td>
 </tr>
 </table>
 
-<sub>Imágenes originales del proyecto y una presentación animada de las pantallas. Las credenciales visibles se han ocultado en las copias públicas.</sub>
+<sub>Material visual original del proyecto. Las credenciales visibles en las copias destinadas a publicación se han ocultado.</sub>
 
-<p align="center"><img src="assets/raio-visual/espectro.gif" width="100%" alt="Separador de colores animado" /></p>
+<p align="center"><img src="assets/raio-espectro.gif" width="100%" alt="Línea multicolor animada" /></p>
 
 ## Demo interactiva
 
-Conoce RAIO directamente desde tu navegador. No necesitas instalar el aplicativo para explorar su demostración pública.
+**Explora RAIO desde tu navegador**, sin instalar la aplicación. La demostración pública permite conocer su interfaz y la experiencia de participación con datos de ejemplo.
 
 <table>
 <tr>
-<td width="60%" align="center"><a href="https://mija450.github.io/RAIO-utea/"><img src="assets/raio-visual/captura-real.png" width="240" alt="Captura de bienvenida de la aplicación" /></a><br/><strong>Una experiencia digital</strong><br/><a href="https://mija450.github.io/RAIO-utea/">Explorar la demo ↗</a></td>
-<td width="40%" align="center"><a href="https://mija450.github.io/RAIO-utea/"><img src="assets/raio-visual/demo-qr.png" width="210" alt="QR de acceso a la demo pública" /></a><br/><strong>Escanea desde tu celular</strong><br/><sub>Acceso a la demostración pública</sub></td>
+<td width="55%" align="center"><a href="https://mija450.github.io/RAIO-utea/"><img src="assets/raio-captura-real.png" alt="Vista original de bienvenida de RAIO" width="230" /></a><br/><strong>Explora la experiencia</strong><br/><a href="https://mija450.github.io/RAIO-utea/">Abrir demostración ↗</a></td>
+<td width="45%" align="center"><a href="https://mija450.github.io/RAIO-utea/"><img src="assets/raio-demo-qr.png" width="205" alt="QR de la demo pública de RAIO" /></a><br/><strong>Escanea y explora</strong><br/><sub>Acceso desde tu celular</sub><br/><br/><a href="https://mija450.github.io/RAIO-utea/"><img src="https://img.shields.io/badge/ABRIR%20DEMO-0E8F9C?style=for-the-badge" alt="Abrir demo" /></a></td>
 </tr>
 </table>
 
-> La demo utiliza datos de ejemplo. No sustituye el sistema oficial de recolección de respuestas. El QR de esta sección abre la demostración; no es una credencial de participación ni un enlace de descarga del APK.
+> La demostración no es el sistema oficial de recolección de respuestas. Su QR abre la demo pública; no es un código de participación ni un enlace al APK.
 
-<p align="center"><a href="https://mija450.github.io/RAIO-utea/"><strong>▶ INICIAR DEMOSTRACIÓN DE RAIO</strong></a></p>
+<p align="center"><img src="assets/raio-pulso.gif" width="100%" alt="Pulso digital animado" /></p>
 
-<p align="center"><img src="assets/raio-visual/linea.gif" width="100%" alt="Pulso digital animado" /></p>
+## Aporte de RAIO
 
-## Una propuesta diferente
+<table>
+<tr>
+<td width="50%" valign="top"><h3>01 / CONOCER</h3><p>Explora el uso académico y cotidiano del celular mediante un cuestionario.</p></td>
+<td width="50%" valign="top"><h3>02 / VISUALIZAR</h3><p>Consulta información de uso y resultados personales en un formato comprensible.</p></td>
+</tr>
+<tr>
+<td valign="top"><h3>03 / REFLEXIONAR</h3><p>Recibe recomendaciones orientativas para gestionar tus hábitos digitales.</p></td>
+<td valign="top"><h3>04 / CONTRIBUIR</h3><p>Participa voluntariamente en una investigación vinculada a la realidad universitaria.</p></td>
+</tr>
+</table>
 
-RAIO no se limita a trasladar una encuesta en papel a una pantalla. Integra la participación digital, el cálculo automático de indicadores y la presentación de información que puede resultar útil para reflexionar sobre el uso del celular.
+### Una propuesta para la comunidad educativa
 
-| Experiencia | Aporte de RAIO |
+| Perspectiva | Valor de la propuesta |
 | :--- | :--- |
-| **Participación digital** | Acceso mediante código y PIN o QR de participación. |
-| **Hábitos digitales** | Cuestionario sobre el uso académico y cotidiano del celular. |
-| **Historial opcional** | Consulta retrospectiva del uso de aplicaciones en Android, cuando está disponible y autorizada. |
-| **Resultados personales** | Información visual y recomendaciones orientativas. |
-| **Investigación** | Gestión y procesamiento de información para el análisis académico. |
+| **Estudiantes** | Autoconocimiento y reflexión sobre el uso del celular. |
+| **Docentes** | Una oportunidad para reflexionar sobre el papel de la tecnología en la educación. |
+| **Investigadores y expertos** | Integración de instrumentos, software y procesamiento de información. |
+| **Comunidad educativa** | Innovación aplicada a necesidades del entorno universitario. |
 
-### Valor para la comunidad universitaria
+RAIO no diagnostica adicciones ni garantiza mejores calificaciones. Busca analizar asociaciones y ofrecer información orientativa, respetando el alcance de la investigación.
 
-| Perspectiva | Propósito |
-| :--- | :--- |
-| Estudiantes | Conocer sus hábitos digitales y reflexionar sobre el uso del tiempo. |
-| Docentes | Promover la reflexión sobre el papel de los dispositivos móviles en la educación. |
-| Expertos e investigadores | Explorar una propuesta de investigación que integra instrumentos y software. |
-| Comunidad universitaria | Conocer alternativas de innovación aplicadas a la realidad educativa. |
-
-El aporte de RAIO es tecnológico y académico. Sus recomendaciones son orientativas; la aplicación no diagnostica adicciones ni garantiza mejores calificaciones.
-
-<p align="center"><img src="assets/raio-visual/espectro.gif" width="100%" alt="Separador de colores animado" /></p>
+<p align="center"><img src="assets/raio-espectro.gif" width="100%" alt="Línea multicolor animada" /></p>
 
 ## Cómo funciona
 
-| Paso | Descripción |
+| Etapa | Experiencia de participación |
 | :---: | :--- |
-| `01` | Accede con las credenciales de tu boleta de participación. |
+| `01` | Accede con tu código y PIN o escanea el QR de tu boleta. |
 | `02` | Lee el consentimiento informado y decide si deseas participar. |
-| `03` | Responde los apartados correspondientes. Puedes continuar sin otorgar el permiso de historial de Android. |
-| `04` | Envía tus respuestas y comprueba que se confirme su recepción. |
-| `05` | Consulta tus resultados y recomendaciones disponibles. |
+| `03` | Responde el cuestionario y elige si autorizas la consulta del historial de Android. |
+| `04` | Envía tus respuestas y espera la confirmación de recepción. |
+| `05` | Explora tus resultados y recomendaciones disponibles. |
 
-No necesitas mantener la aplicación instalada durante siete días para que consulte el historial retrospectivo disponible. Si tienes un envío pendiente, conserva la aplicación y sus datos hasta confirmar la recepción.
+El historial de Android, cuando está disponible y es autorizado, corresponde a información retrospectiva. No se requiere mantener instalada RAIO durante siete días para obtenerlo. Si existen respuestas pendientes, conserva la aplicación hasta confirmar su envío.
 
-<p align="center"><img src="assets/raio-visual/linea.gif" width="100%" alt="Pulso digital animado" /></p>
+### ¿Qué estudia RAIO?
 
-## Investigación y contexto educativo
+El proyecto considera cuatro dimensiones independientes: uso académico-técnico, uso no académico, dependencia tecnológica y distracción académica. El rendimiento académico se estudia mediante las calificaciones finales declaradas voluntariamente en el estudio principal. El análisis se orienta a la relación entre variables, no a establecer causalidad.
 
-RAIO surge en el contexto de una investigación universitaria en Cusco, Perú. El estudio se orienta a cuatro dimensiones independientes del uso del celular.
-
-| Dimensión | Qué busca conocer |
-| :--- | :--- |
-| Uso académico-técnico | Actividades relacionadas con la formación académica. |
-| Uso no académico | Actividades ajenas al contexto académico. |
-| Dependencia tecnológica | Conductas vinculadas con la necesidad de utilizar el dispositivo. |
-| Distracción académica | Interrupciones y dificultades de atención. |
-
-El rendimiento académico se estudia a partir de las calificaciones finales declaradas voluntariamente en el estudio principal. El proyecto analiza asociaciones, no establece relaciones causales.
-
-<table>
-<tr>
-<td width="70%" align="center"><img src="assets/raio-visual/universidad.png" width="100%" alt="Sede universitaria UTEA Cusco" /><br/><sub>Contexto universitario · Cusco, Perú</sub></td>
-<td width="30%" align="center"><img src="assets/raio-visual/utea.png" width="100" alt="Escudo de la Universidad Tecnológica de los Andes" /><br/><strong>UTEA</strong><br/><sub>Contexto académico del proyecto</sub></td>
-</tr>
-</table>
-
-<p align="center"><img src="assets/raio-visual/espectro.gif" width="100%" alt="Separador de colores animado" /></p>
+<p align="center"><img src="assets/raio-pulso.gif" width="100%" alt="Pulso digital animado" /></p>
 
 ## Privacidad
 
-La participación es voluntaria y la información se trata de forma confidencial mediante códigos. El acceso a las estadísticas de uso de Android es opcional y no está diseñado para consultar mensajes, fotografías, contactos, contraseñas ni el contenido privado de las aplicaciones.
-
-### Preguntas frecuentes
+La participación es voluntaria y confidencial. Los datos se vinculan mediante códigos de participación. El permiso para consultar estadísticas de uso de Android es opcional y no está diseñado para acceder al contenido de mensajes, fotografías, contactos, contraseñas ni conversaciones.
 
 <details>
-<summary><strong>¿Puedo explorar RAIO sin instalar la aplicación?</strong></summary>
-<p>Sí. Puedes utilizar la demostración pública desde tu navegador.</p>
+<summary><strong>¿Puedo utilizar RAIO sin otorgar el permiso de uso de aplicaciones?</strong></summary>
+<p>Sí. El acceso a las estadísticas de uso es opcional.</p>
 </details>
 <details>
-<summary><strong>¿Es obligatorio permitir el acceso al historial de uso?</strong></summary>
-<p>No. Puedes continuar sin otorgar ese permiso.</p>
+<summary><strong>¿Es necesario instalar RAIO para conocer la propuesta?</strong></summary>
+<p>No. La demostración pública permite explorar la experiencia desde el navegador.</p>
 </details>
 <details>
-<summary><strong>¿Tengo que esperar siete días para participar?</strong></summary>
-<p>No. Los siete días se refieren a la consulta retrospectiva de información disponible, no a un periodo obligatorio de instalación.</p>
+<summary><strong>¿Debo esperar siete días?</strong></summary>
+<p>No. El periodo corresponde al historial retrospectivo disponible, no a un seguimiento obligatorio.</p>
 </details>
 <details>
-<summary><strong>¿Qué sucede si se interrumpe la conexión?</strong></summary>
-<p>Conserva los datos pendientes en la aplicación y comprueba la confirmación del envío cuando recuperes la conexión.</p>
-</details>
-<details>
-<summary><strong>¿RAIO predice mi rendimiento académico?</strong></summary>
-<p>No. El propósito es estudiar la relación entre las variables de investigación y ofrecer información orientativa.</p>
+<summary><strong>¿Qué sucede si pierdo la conexión?</strong></summary>
+<p>Conserva la aplicación y sus datos pendientes hasta que puedas verificar la recepción de tus respuestas.</p>
 </details>
 
-<p align="center"><img src="assets/raio-visual/linea.gif" width="100%" alt="Pulso digital animado" /></p>
+<p align="center"><img src="assets/raio-espectro.gif" width="100%" alt="Línea multicolor animada" /></p>
 
 ## Tecnología
 
-La propuesta integra una aplicación móvil, gestión centralizada de respuestas y herramientas de procesamiento estadístico.
+<p align="center"><img src="assets/banner_2.png" width="100%" alt="Identidad original de RAIO y Flutter" /></p>
+
+RAIO integra una aplicación móvil desarrollada en Flutter, un servidor de gestión de datos y un panel administrativo para apoyar el procesamiento de la información de investigación.
 
 <details>
-<summary><strong>Ver arquitectura y enfoque de desarrollo</strong></summary>
-<br/>
-<img src="assets/raio-visual/arquitectura.svg" width="100%" alt="Arquitectura general de RAIO" />
-<p>El proyecto utiliza Flutter, PHP y MySQL y se desarrolla bajo el enfoque Mobile-D. Contempla exportaciones para el procesamiento estadístico, incluyendo SPSS. La validación del instrumento y la evaluación funcional del aplicativo son procesos distintos.</p>
+<summary><strong>Conocer el enfoque tecnológico</strong></summary>
+<p>Flutter y Dart en la aplicación, PHP y MySQL para la gestión de información, metodología de desarrollo Mobile-D y herramientas de exportación estadística para SPSS. El objetivo es reducir la digitación manual y facilitar el análisis de los datos, manteniendo separados los registros técnicos y los de investigación.</p>
 </details>
 
-### Proyección
-
-RAIO propone una forma de integrar la tecnología móvil con la investigación educativa. Su adaptación a otros contextos universitarios dependerá de las evaluaciones, necesidades y autorizaciones correspondientes.
-
-<p align="center"><img src="assets/raio-visual/espectro.gif" width="100%" alt="Separador de colores animado" /></p>
+<p align="center"><img src="assets/raio-pulso.gif" width="100%" alt="Pulso digital animado" /></p>
 
 <div align="center">
-  <img src="assets/raio-visual/logo.png" width="84" alt="Logotipo original RAIO" />
-  <h3>RAIO</h3>
+  <img src="assets/raio-app-logo.png" alt="Logotipo RAIO" width="88" />
+  <h2>RAIO</h2>
   <p><strong>Investigar · Comprender · Innovar</strong></p>
-  <p><a href="https://mija450.github.io/RAIO-utea/">Explorar la demostración</a> &nbsp; · &nbsp; <a href="https://github.com/mija450/RAIO-utea">Repositorio del proyecto</a></p>
-  <sub>Tecnología aplicada a la educación y la investigación.</sub>
+  <p><a href="https://mija450.github.io/RAIO-utea/">Explorar demostración</a> · <a href="https://github.com/mija450/RAIO-utea">Repositorio del proyecto</a></p>
+  <sub>Tecnología aplicada a la educación y la investigación · Cusco, Perú · 2026</sub>
 </div>
+
+<p align="center"><img src="assets/raio-espectro.gif" width="100%" alt="Línea multicolor animada" /></p>
